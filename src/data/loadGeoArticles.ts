@@ -212,7 +212,7 @@ function toPost(article: GeoArticle): BlogPost | null {
     },
     sources,
     availableLangs: ['en', 'zh'],
-    indexLangs: ['en', 'zh'],
+    indexLangs: ['en'],
     contentStatus: 'ready',
     resourceType: kind.resourceType,
     tags: [kind.resourceType],

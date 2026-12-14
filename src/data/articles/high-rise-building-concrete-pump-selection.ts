@@ -5,90 +5,109 @@ const L = (en: string, zh: string): LocalizedText => ({ en, zh });
 
 export const article: BlogPost = {
   slug: 'high-rise-building-concrete-pump-selection',
-  title: { en: "Tower block — Streets in the sky / Towers in the park and microdistricts / Asia / Europe", zh: "高层建筑混凝土泵选型：Tower block（Streets in the sky / Towers in the park and microdistricts / Asia / Europe）", pt: "High-rise building concrete pump selection: Tower block — Streets in the sky / Towers in the park and microdistricts / Asia / Europe", ar: "High-rise building concrete pump selection: Tower block — Streets in the sky / Towers in the park and microdistricts / Asia / Europe", ru: "High-rise building concrete pump selection: Tower block — Streets in the sky / Towers in the park and microdistricts / Asia / Europe" },
-  seoTitle: { en: "Tower block — Streets in the sky", zh: "Tower block：Streets in the sky", pt: "Tower block — Streets in the sky", ar: "Tower block — Streets in the sky", ru: "Tower block — Streets in the sky" },
-  description: { en: "Opening the source at “Streets in the sky” means reading that page, not a second catalogue for High-rise building concrete pump selection. Printed cells already on this page: 13 mm, 2 cm, 3 m, 60 m.", zh: "翻到来源页的「Streets in the sky」，读的是那一页，不是高层建筑混凝土泵选型的第二份目录。本页已经印出的读数：13 mm, 2 cm, 3 m, 60 m。", pt: "Abrir a origem em “Streets in the sky” é ler essa página, não um segundo catálogo de High-rise building concrete pump selection. Valores já impressos nesta página: 13 mm, 2 cm, 3 m, 60 m.", ar: "فتح المصدر عند «Streets in the sky» يعني قراءة تلك الصفحة، لا كتالوجًا ثانيًا لـ High-rise building concrete pump selection. قيم مطبوعة أصلًا في هذه الصفحة: 13 mm, 2 cm, 3 m, 60 m.", ru: "Открыть источник на “Streets in the sky” значит читать ту страницу, а не второй каталог High-rise building concrete pump selection. Уже напечатанные значения на этой странице: 13 mm, 2 cm, 3 m, 60 m." },
+  title: L(
+    'High-rise building concrete pump selection: convert floors to metres first',
+    '高层建筑混凝土泵选型：先把楼层换成垂直米数',
+  ),
+  seoTitle: L(
+    'Match High-Rise Floors to Catalogue Vertical Metres',
+    '高层楼层先换成目录里的垂直米数',
+  ),
+  description: L(
+    'Convert the building to vertical metres and add the horizontal pipe before opening an Xingtai row. Electric 60 lists fine-stone vertical 600 m; Electric 80 lists 300 m vertical at 2 cm aggregate.',
+    '先把楼换成垂直米数，再加上水平管，再打开邢台的一行。电动60型细石垂直是600 m；电动80型在2 cm骨料时垂直是300 m。',
+  ),
   category: 'application-solutions',
-  date: '2026-08-28',
-  keywords: [
-    'high rise concrete pump',
-    'vertical pumping height',
-    'electric 80 concrete pump',
-  ],
-  relatedProductSlugs: [
-    'electric-40-concrete-pump',
-    'electric-60-concrete-pump',
-    'electric-80-concrete-pump',
-  ],
-  relatedArticleSlugs: [
-    'concrete-pump-for-slope-retaining-wall',
-    'concrete-pump-vertical-vs-horizontal-distance',
-    'concrete-pump-motor-kw-vs-output',
-  ],
+  date: '2026-09-02',
+  dateModified: '2026-10-16',
+  keywords: ['high-rise concrete pump', 'concrete pump vertical distance', 'electric 60 concrete pump'],
+  primaryKeyword: 'high-rise concrete pump selection',
+  relatedProductSlugs: ['electric-60-concrete-pump', 'electric-80-concrete-pump', 'electric-40-concrete-pump'],
+  relatedArticleSlugs: ['low-pressure-40-concrete-pump-guide', 'electric-20-vs-30-concrete-pump'],
   relatedPaths: [
-    {
-      href: '/products/electric-concrete-pumps',
-      label: L(
-        'Electric concrete pump catalogue',
-        '电动混凝土泵目录',
-      ),
-    },
-    {
-      href: '/solutions/construction',
-      label: L(
-        'Concrete pump for building construction',
-        '建筑施工混凝土泵方案',
-      ),
-    },
-    {
-      href: '/product-selection-guide',
-      label: L(
-        'Concrete pump product selection guide',
-        '混凝土泵选型指南',
-      ),
-    },
+    { href: '/products/electric-60-concrete-pump', label: L('Electric 60 product page', '电动60型产品页') },
+    { href: '/products/electric-80-concrete-pump', label: L('Electric 80 product page', '电动80型产品页') },
+    { href: '/product-selection-guide', label: L('Selection guide', '选型指南') },
   ],
+  indexLangs: ['en'],
+  answerBlock: {
+    what: L(
+      'A floor count is not a pump model. Measure vertical metres and horizontal pipe, then compare that pair with one Xingtai row.',
+      '楼层数不是泵的型号。先量垂直米数和水平管，再拿这一对数字去对邢台的一行。',
+    ),
+    who: L(
+      'Buyers placing concrete above the compact-pump rows and comparing Electric 40, Electric 60, and Electric 80.',
+      '浇筑高度已经超出紧凑泵、正在比较电动40、电动60和电动80的买家。',
+    ),
+    factors: [
+      L('Electric 60 fine stone: 200 m horizontal / 600 m vertical', '电动60型细石：水平200 m / 垂直600 m'),
+      L('Electric 80: 900 m horizontal / 300 m vertical at 2 cm aggregate', '电动80型：2 cm骨料时水平900 m / 垂直300 m'),
+      L('No truck-mounted boom is in this catalogue', '本目录没有车载布料杆'),
+    ],
+    relatedModels: ['electric-60-concrete-pump', 'electric-80-concrete-pump', 'electric-40-concrete-pump'],
+  },
   content: [
     {
-      heading: { en: "Streets in the sky", zh: "Streets in the sky", pt: "Streets in the sky", ar: "Streets in the sky", ru: "Streets in the sky" },
+      heading: L('Floors become metres, then a named row', '楼层先变成米，再点名一行'),
       paragraphs: [
-        { en: "Opening the source at “Streets in the sky” means reading that page, not a second catalogue for High-rise building concrete pump selection. Printed cells already on this page: 13 mm, 2 cm, 3 m, 60 m.", zh: "翻到来源页的「Streets in the sky」，读的是那一页，不是高层建筑混凝土泵选型的第二份目录。本页已经印出的读数：13 mm, 2 cm, 3 m, 60 m。", pt: "Abrir a origem em “Streets in the sky” é ler essa página, não um segundo catálogo de High-rise building concrete pump selection. Valores já impressos nesta página: 13 mm, 2 cm, 3 m, 60 m.", ar: "فتح المصدر عند «Streets in the sky» يعني قراءة تلك الصفحة، لا كتالوجًا ثانيًا لـ High-rise building concrete pump selection. قيم مطبوعة أصلًا في هذه الصفحة: 13 mm, 2 cm, 3 m, 60 m.", ru: "Открыть источник на “Streets in the sky” значит читать ту страницу, а не второй каталог High-rise building concrete pump selection. Уже напечатанные значения на этой странице: 13 mm, 2 cm, 3 m, 60 m." },
-        { en: "High Rise Concrete Pump Selection | Vertical Pumping Height | Electric 80", zh: "邢台工程师先把楼层换成垂直米数，再计入水平管路，对照电动40、60、80目录高度选型。我们不销售车载布料杆。", pt: "As casas em branco nesta página continuam em branco. “Streets in the sky” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Streets in the sky» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Streets in the sky” их не заполняет." },
+        L(
+          'Hebei Pinjin Machinery does not publish a pump called “high-rise”. The Xingtai tables publish horizontal and vertical metres on each model. Convert the storeys you have to vertical metres, add the ground pipe you will actually lay, and only then open a row.',
+          '河北品锦机械没有一台名叫「高层」的泵。邢台的表在每个型号上写的是水平米数和垂直米数。先把你的层数换成垂直米，加上实际要铺的地面管，然后再打开某一行。',
+        ),
+        L(
+          'Pinjin does not sell truck-mounted placing booms. A trailer pump still needs pipeline to the pour.',
+          '品锦不销售车载布料杆。拖式泵仍然要把管路接到浇筑点。',
+        ),
       ],
       image: {
-        src: "/images/articles/high-rise-building-concrete-pump-selection/Flemington_aerial.jpg",
-        alt: { en: "Figure from the source page about Tower block", zh: "来源页插图：Tower block", pt: "Figura da página de origem sobre Tower block", ar: "صورة من صفحة المصدر عن Tower block", ru: "Иллюстрация со страницы-источника: Tower block" },
-        caption: { en: "Image from the source page: https://en.wikipedia.org/wiki/Tower_block", zh: "图片来自来源页：https://en.wikipedia.org/wiki/Tower_block", pt: "Imagem da página de origem: https://en.wikipedia.org/wiki/Tower_block", ar: "صورة من صفحة المصدر: https://en.wikipedia.org/wiki/Tower_block", ru: "Изображение со страницы-источника: https://en.wikipedia.org/wiki/Tower_block" },
+        src: '/images/factory/pinjin-concrete-pump-manufacturing.webp',
+        alt: L(
+          'Concrete pump manufacturing floor at Hebei Pinjin Machinery in Xingtai',
+          '河北品锦机械邢台的混凝土泵制造车间',
+        ),
       },
     },
     {
-      heading: { en: "Towers in the park and microdistricts", zh: "Towers in the park and microdistricts", pt: "Towers in the park and microdistricts", ar: "Towers in the park and microdistricts", ru: "Towers in the park and microdistricts" },
+      heading: L('Three rows that are not interchangeable', '三行不能互相替换'),
       paragraphs: [
-        { en: "“Towers in the park and microdistricts” is a chapter on the source page. It does not rename High-rise building concrete pump selection. No added figure is taken from that chapter.", zh: "「Towers in the park and microdistricts」是来源页自己的章节，不会把高层建筑混凝土泵选型改成另一条目录。这一节不另加数字。", pt: "“Towers in the park and microdistricts” é um capítulo da página de origem. Não muda o nome de High-rise building concrete pump selection. Esse capítulo não acrescenta valor.", ar: "«Towers in the park and microdistricts» فصل في صفحة المصدر. لا يغيّر اسم High-rise building concrete pump selection. هذا الفصل لا يضيف رقمًا.", ru: "“Towers in the park and microdistricts” — глава на странице-источнике. Она не переименовывает High-rise building concrete pump selection. Эта глава не добавляет цифру." },
+        L(
+          'Electric 40 lists 45 kW, 21 m³/h, 23 MPa, and fine-stone pumping of 120 m horizontal / 360 m vertical. Its 13 mm aggregate distance is shorter: 40 m / 120 m.',
+          '电动40型列出45 kW、21 m³/h、23 MPa，细石输送是水平120 m / 垂直360 m。13 mm骨料的距离更短：40 m / 120 m。',
+        ),
+        L(
+          'Electric 60 lists 90 kW, 40 m³/h, 35 MPa, hopper 0.7 m³, and 3300 kg. Fine stone is 200 m horizontal / 600 m vertical. The 13 mm stone row is 150 m / 450 m, and the 24 mm stone row is 100 m / 300 m.',
+          '电动60型列出90 kW、40 m³/h、35 MPa、料斗0.7 m³、3300 kg。细石是水平200 m / 垂直600 m。13 mm石子是150 m / 450 m，24 mm石子是100 m / 300 m。',
+        ),
+        L(
+          'Electric 80 / HBT80-1816-110 lists 110 kW, 60 m³/h, 40 MPa, hopper 0.7 m³, and 6000 kg. Its distance cell is 900 m horizontal / 300 m vertical for aggregate up to 2 cm. The long horizontal reach does not mean the vertical cell is also 900 m.',
+          '电动80型 / HBT80-1816-110列出110 kW、60 m³/h、40 MPa、料斗0.7 m³、6000 kg。它的距离格是水平900 m / 垂直300 m，骨料到2 cm。水平远，不等于垂直也是900 m。',
+        ),
       ],
     },
     {
-      heading: { en: "Asia", zh: "Asia", pt: "Asia", ar: "Asia", ru: "Asia" },
+      heading: L('Stone size changes the distance on the same pump', '同一台泵，石子一变，距离就变'),
       paragraphs: [
-        { en: "High-rise building concrete pump selection remains the row this document already had. “Asia” explains the source topic and adds no cell. No added figure is taken from that chapter.", zh: "高层建筑混凝土泵选型还是本文原有的那一行。「Asia」讲的是来源页的题目，不另加单元格。这一节不另加数字。", pt: "High-rise building concrete pump selection continua a ser a linha que este texto já tinha. “Asia” explica o tema da origem e não acrescenta casa. Esse capítulo não acrescenta valor.", ar: "High-rise building concrete pump selection يبقى الصف الذي كان في هذا النص. «Asia» يشرح موضوع المصدر ولا يضيف خانة. هذا الفصل لا يضيف رقمًا.", ru: "High-rise building concrete pump selection остаётся строкой, которая уже была в этом тексте. “Asia” объясняет тему источника и не добавляет клетку. Эта глава не добавляет цифру." },
+        L(
+          'On Electric 60 the fine-stone vertical cell is 600 m and the 24 mm vertical cell is 300 m. Quote the stone you will pump. Sending only a floor count leaves the row unchosen.',
+          '在电动60型上，细石垂直格是600 m，24 mm垂直格是300 m。报你要泵的石子。只报楼层数，这一行还定不下来。',
+        ),
       ],
     },
-    {
-      heading: { en: "Europe", zh: "Europe", pt: "Europe", ar: "Europe", ru: "Europe" },
-      paragraphs: [
-        { en: "Keep “Europe” and High-rise building concrete pump selection apart. The source does not fill a blank cell. Printed cells already on this page: 13 mm, 2 cm, 3 m, 60 m.", zh: "把「Europe」和高层建筑混凝土泵选型分开。来源页不填空白格。本页已经印出的读数：13 mm, 2 cm, 3 m, 60 m。", pt: "Separe “Europe” e High-rise building concrete pump selection. A origem não preenche uma casa em branco. Valores já impressos nesta página: 13 mm, 2 cm, 3 m, 60 m.", ar: "افصل «Europe» عن High-rise building concrete pump selection. المصدر لا يملأ خانة فارغة. قيم مطبوعة أصلًا في هذه الصفحة: 13 mm, 2 cm, 3 m, 60 m.", ru: "Держите “Europe” и High-rise building concrete pump selection отдельно. Источник не заполняет пустую клетку. Уже напечатанные значения на этой странице: 13 mm, 2 cm, 3 m, 60 m." },
-        { en: "Blank cells on this page stay blank. “Europe” does not fill them.", zh: "本页没写出来的格子继续空着。「Europe」不去填它们。", pt: "As casas em branco nesta página continuam em branco. “Europe” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Europe» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Europe” их не заполняет." },
-      ],
-    }
   ],
   faqs: [
     {
-      question: { en: "Does “Streets in the sky” add a cell to High-rise building concrete pump selection?", zh: "「Streets in the sky」会给高层建筑混凝土泵选型增加单元格吗？", pt: "“Streets in the sky” acrescenta uma casa a High-rise building concrete pump selection?", ar: "هل يضيف «Streets in the sky» خانة إلى High-rise building concrete pump selection؟", ru: "Добавляет ли “Streets in the sky” клетку к High-rise building concrete pump selection?" },
-      answer: { en: "No. High Rise Concrete Pump Selection | Vertical Pumping Height | Electric 80", zh: "不会。邢台工程师先把楼层换成垂直米数，再计入水平管路，对照电动40、60、80目录高度选型。我们不销售车载布料杆。", pt: "Não. Valores já impressos nesta página: 13 mm, 2 cm, 3 m, 60 m.", ar: "لا. قيم مطبوعة أصلًا في هذه الصفحة: 13 mm, 2 cm, 3 m, 60 m.", ru: "Нет. Уже напечатанные значения на этой странице: 13 mm, 2 cm, 3 m, 60 m." },
+      question: L('Does Electric 80 pump 900 m straight up?', '电动80型能垂直打900 m吗？'),
+      answer: L(
+        'No. The published cell is 900 m horizontal and 300 m vertical for aggregate up to 2 cm.',
+        '不能。公布的格子是水平900 m、垂直300 m，骨料到2 cm。',
+      ),
     },
     {
-      question: { en: "Can “Towers in the park and microdistricts” fill a blank cell for High-rise building concrete pump selection?", zh: "「Towers in the park and microdistricts」能补上高层建筑混凝土泵选型的空白格吗？", pt: "“Towers in the park and microdistricts” pode preencher uma casa em branco de High-rise building concrete pump selection?", ar: "هل يستطيع «Towers in the park and microdistricts» ملء خانة فارغة لـ High-rise building concrete pump selection؟", ru: "Может ли “Towers in the park and microdistricts” заполнить пустую клетку для High-rise building concrete pump selection?" },
-      answer: { en: "No. Blank cells for High-rise building concrete pump selection stay blank.", zh: "不能。高层建筑混凝土泵选型没写出来的格子继续空着。", pt: "Não. As casas em branco de High-rise building concrete pump selection continuam em branco.", ar: "لا. الخانات الفارغة لـ High-rise building concrete pump selection تبقى فارغة.", ru: "Нет. Пустые клетки для High-rise building concrete pump selection остаются пустыми." },
-    }
+      question: L('Can a compact Electric 15 cover a tower?', '紧凑的电动15型能打塔楼吗？'),
+      answer: L(
+        'No. Electric 15 lists 15–20 m vertical. Use a row whose vertical cell covers the metres you measured.',
+        '不能。电动15型的垂直高度是15–20 m。要用垂直格盖住你量到的米数的那一行。',
+      ),
+    },
   ],
 };

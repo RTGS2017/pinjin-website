@@ -346,13 +346,103 @@ export const sprayingMachineProducts: Product[] = [
     ),
     notSuitable: [
       L('Not a trailer concrete pump, mixing plant or truck-mounted boom pump.', '不是拖式混凝土泵、搅拌站或车载臂架泵。'),
+      L('Not the M10 concrete spraying machine (220/380 V, 3 kW, aggregate 6 mm, 80 L hopper, 130 kg). The M10 sheet does not print a conveying distance.', '不是 M10 混凝土喷涂机（220/380V、3 kW、骨料 6 mm、料斗 80 L、130 kg）。M10 页没有印输送距离。'),
       L('Not for coarse aggregate or ≤8 mm concrete-mortar spraying listed on the hydraulic machines.', '不适用于液压机目录中的粗骨料或粒径 ≤8 mm 混凝土砂浆喷涂。'),
       L('Not a substitute for the diesel concrete spraying machine on sites without 380 V.', '现场没有 380V 时，不能替代柴油混凝土喷涂机。'),
       L('Not a 5 m³/h or 7 m³/h hydraulic concrete sprayer.', '不是 5 m³/h 或 7 m³/h 液压混凝土喷涂机。'),
     ],
     howToSelect: L(
-      'Confirm plaster/gypsum, particle ≤4 mm, 30 L/min, 25 mm hose and 380 V/50 Hz against this M9 table. Concrete mortar at ≤8 mm belongs on the hydraulic concrete sprayers. No grid → diesel concrete sprayer. Then inquire.',
-      '对照本页确认石膏/抹灰、粒径 ≤4 mm、30 L/min、管径 25 mm 与 380V/50Hz。粒径 ≤8 mm 的混凝土砂浆请看液压混凝土喷涂机。无电网 → 柴油混凝土喷涂机。然后再询盘。',
+      'Confirm plaster/gypsum, particle ≤4 mm, 30 L/min, 25 mm hose and 380 V/50 Hz against this M9 table. Concrete spraying at 30 L/min with aggregate 6 mm and 220/380 V is the M10 row, which does not print a conveying distance. Concrete mortar at ≤8 mm belongs on the hydraulic concrete sprayers. No grid → diesel concrete sprayer. Then inquire.',
+      '对照本页确认石膏/抹灰、粒径 ≤4 mm、30 L/min、管径 25 mm 与 380V/50Hz。30 L/min、骨料 6 mm、220/380V 的混凝土喷涂是 M10，该页没有印输送距离。粒径 ≤8 mm 的混凝土砂浆请看液压混凝土喷涂机。无电网 → 柴油混凝土喷涂机。然后再询盘。',
+    ),
+  },
+  {
+    id: 'sm-10',
+    name: L('M10 Concrete Spraying Machine', 'M10混凝土喷涂机'),
+    slug: 'm10-concrete-spraying-machine',
+    category: 'spraying-machine',
+    inquiryOnly: true,
+    ...imgPaths('m10-concrete-spraying-machine'),
+    shortDescription: L(
+      'M10 concrete spraying machine from the Xingtai sheet — 220/380 V, main motor 3 kW, air compressor 1000 W, 30 L/min, 50 bar, aggregate 6 mm, hopper 80 L, 130 kg.',
+      '邢台参数页上的 M10 混凝土喷涂机：220/380V、主电机 3 kW、空压机 1000 W、30 L/min、50 bar、骨料 6 mm、料斗 80 L、整机 130 kg。',
+    ),
+    productIntroduction: L(
+      'M10 Concrete Spraying Machine is a concrete spraying machine manufactured by Hebei Pinjin Machinery in Xingtai, Hebei, China. Printed parameters: voltage 220 V/380 V, main motor 3 kW, air compressor 1000 W, output 30 L/min, pumping pressure 50 bar, max aggregate 6 mm, hopper 80 L, loading height 95 cm, 1000 × 600 × 1650 mm, total weight 130 kg. This sheet does not print a horizontal or vertical conveying distance or a hose diameter.',
+      'M10混凝土喷涂机由河北品锦机械在中国河北邢台制造。印刷参数：电压 220V/380V、主电机 3 kW、空压机 1000 W、输送量 30 L/min、泵送压力 50 bar、最大骨料 6 mm、料斗 80 L、上料高度 95 cm、外形 1000 × 600 × 1650 mm、总重 130 kg。该页没有印水平或垂直输送距离，也没有印管径。',
+    ),
+    applicationScenarios: [
+      L('Concrete spraying inside the printed 30 L/min and 6 mm aggregate', '落在已印 30 L/min 与骨料 6 mm 内的混凝土喷涂'),
+      L('Sites that can supply 220 V or 380 V for the 3 kW motor and 1000 W compressor', '能为 3 kW 电机和 1000 W 空压机提供 220V 或 380V 的工地'),
+      L('Jobs matched to the printed 80 L hopper and 95 cm loading height', '对照已印 80 L 料斗与 95 cm 上料高度的作业'),
+    ],
+    keyFeatures: [
+      L('Main motor 3 kW, compressor 1000 W', '主电机 3 kW，空压机 1000 W'),
+      L('Output 30 L/min, pressure 50 bar', '输送量 30 L/min，压力 50 bar'),
+      L('Aggregate 6 mm, weight 130 kg', '骨料 6 mm，整机 130 kg'),
+    ],
+    specifications: [
+      spec('Model', '型号', 'M10'),
+      spec('Main Motor Power', '主电机功率', '3 kW'),
+      spec('Output Capacity', '理论输送量', '30 L/min'),
+      spec('Max. Outlet Pressure', '最大出口压力', '50 bar'),
+      spec('Max. Aggregate Size', '最大骨料粒径', '6 mm'),
+      specLoc('Power Supply', '电源', '220 V / 380 V', '220V/380V'),
+      spec('Air Compressor Power', '空压机功率', '1000 W'),
+      spec('Hopper Capacity', '料斗容积', '80 L'),
+      spec('Loading Height', '上料高度', '95 cm'),
+      spec('Dimensions (L×W×H)', '外形尺寸', '1000 × 600 × 1650 mm'),
+      spec('Main Unit Weight', '整机重量', '130 kg'),
+    ],
+    seo: buildSeo(
+      'M10 Concrete Spraying Machine',
+      'M10混凝土喷涂机',
+      'M10 concrete spraying machine manufacturer China',
+      [
+        'M10 concrete spraying machine China factory',
+        '3 kW concrete sprayer 30 L/min Xingtai',
+        '220V 380V concrete spraying machine manufacturer',
+      ],
+      [
+        'buy M10 concrete spraying machine from Hebei Pinjin Machinery Xingtai',
+        '30 L/min 50 bar concrete spraying machine China factory',
+      ],
+      'Hebei Pinjin Machinery manufactures the M10 concrete spraying machine in Xingtai. Printed data: 220/380 V, 3 kW, compressor 1000 W, 30 L/min, 50 bar, aggregate 6 mm, hopper 80 L, 130 kg. The sheet does not print a conveying distance. Quote only. Not the M9 plaster machine.',
+      '河北品锦机械在中国邢台生产 M10 混凝土喷涂机。印刷数据：220/380V、3 kW、空压机 1000 W、30 L/min、50 bar、骨料 6 mm、料斗 80 L、130 kg。该页没有印输送距离。询价报价。不是 M9 石膏机。',
+    ),
+    geo: buildGeo(
+      'Concrete Spraying Machine',
+      '混凝土喷涂机',
+      L(
+        'An M10 concrete spraying machine listed on the Hebei Pinjin Machinery sheet and manufactured in Xingtai, China.',
+        '河北品锦机械参数页上的 M10 混凝土喷涂机，在中国邢台制造。',
+      ),
+      L(
+        'Contractors matching 30 L/min, 50 bar, aggregate 6 mm and 220/380 V to a concrete spraying job.',
+        '需要按 30 L/min、50 bar、骨料 6 mm 与 220/380V 对照混凝土喷涂的承包商。',
+      ),
+      L(
+        'Spraying jobs that fit the printed 80 L hopper, 95 cm loading height and 130 kg machine. Distance is not printed on this sheet.',
+        '能对上已印 80 L 料斗、95 cm 上料高度与 130 kg 整机的喷涂作业。该页没有印输送距离。',
+      ),
+      L(
+        'Factory-direct Xingtai manufacturer with a printed 3 kW / 30 L/min M10 table.',
+        '邢台工厂直供，印刷表公开 M10 的 3 kW / 30 L/min。',
+      ),
+    ),
+    directAnswer: L(
+      'M10 is a Xingtai concrete spraying machine listing 220/380 V, a 3 kW main motor, a 1000 W air compressor, 30 L/min, 50 bar, max aggregate 6 mm, an 80 L hopper, 95 cm loading height and 130 kg. The sheet does not print a conveying distance or hose diameter. It is not the M9 plaster machine (380 V/50 Hz, 115 L, ≤4 mm, 50 m / 20 m, 200 kg), not a 5 m³/h hydraulic concrete sprayer and not a trailer concrete pump. Quote only.',
+      'M10 是邢台混凝土喷涂机，印刷为 220/380V、主电机 3 kW、空压机 1000 W、30 L/min、50 bar、最大骨料 6 mm、料斗 80 L、上料高度 95 cm、整机 130 kg。该页没有印输送距离或管径。它不是 M9 石膏机（380V/50Hz、料斗 115 L、粒径 ≤4 mm、50 m / 20 m、200 kg），不是 5 m³/h 液压混凝土喷涂机，也不是拖式混凝土泵。询价报价。',
+    ),
+    notSuitable: [
+      L('Not a trailer concrete pump, mixing plant or truck-mounted boom pump.', '不是拖式混凝土泵、搅拌站或车载臂架泵。'),
+      L('Not the M9 automatic plaster sprayer (380 V/50 Hz, 115 L hopper, particle ≤4 mm, 50 m / 20 m, 200 kg).', '不是 M9 全自动石膏喷涂机（380V/50Hz、料斗 115 L、粒径 ≤4 mm、50 m / 20 m、200 kg）。'),
+      L('Not a 5 m³/h or 7 m³/h hydraulic concrete sprayer, and not the diesel concrete sprayer.', '不是 5 m³/h 或 7 m³/h 液压混凝土喷涂机，也不是柴油混凝土喷涂机。'),
+      L('Do not assign a pumping distance. The M10 sheet does not print horizontal or vertical metres.', '不要给它补输送距离。M10 页没有印水平或垂直米数。'),
+    ],
+    howToSelect: L(
+      'Confirm 220/380 V, 3 kW main motor, 1000 W compressor, 30 L/min, 50 bar, aggregate 6 mm and the 80 L hopper against this M10 sheet. Plaster at ≤4 mm with a printed 50 m / 20 m → M9. Concrete mortar at 5 m³/h and ≤8 mm → the hydraulic concrete sprayer. No grid → the diesel concrete sprayer. Then inquire.',
+      '对照本页确认 220/380V、主电机 3 kW、空压机 1000 W、30 L/min、50 bar、骨料 6 mm 与 80 L 料斗。粒径 ≤4 mm 且已印 50 m / 20 m 的石膏 → M9。5 m³/h、粒径 ≤8 mm 的混凝土砂浆 → 液压混凝土喷涂机。无电网 → 柴油混凝土喷涂机。然后再询盘。',
     ),
   },
   {

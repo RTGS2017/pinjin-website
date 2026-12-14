@@ -2,7 +2,7 @@
 """Generate the page sitemap, image sitemap, robots.txt, and llms.txt.
 
 Layout:
-  sitemap.xml        canonical en/zh pages (urlset + hreflang)
+  sitemap.xml        canonical English pages (urlset + hreflang)
   image-sitemap.xml  images attached to the pages that show them
   robots.txt         lists both sitemaps
   llms.txt           Medium Markdown catalog for agents (https://llmstxt.org/).
@@ -30,8 +30,8 @@ ROOT = Path(__file__).resolve().parents[1] / "public"
 ENV_FILE = Path(__file__).resolve().parents[1] / ".env"
 DEFAULT_BASE = "https://pinjinpump.com"
 
-# 仅 en + zh 进入 sitemap / hreflang。pt/ar/ru 界面仍可打开，暂不作为独立索引语言。
-LANGS = ["en", "zh"]
+# 只收录英文。zh/pt/ar/ru 界面仍可打开，不进 sitemap，也不写 hreflang。
+LANGS = ["en"]
 HREFLANG = {
     "en": "en",
     "zh": "zh-CN",
@@ -67,6 +67,7 @@ ELECTRIC = [
 DIESEL = [
     "tractor-4100-concrete-pump",
     "rural-diesel-concrete-pump",
+    "diesel-20-concrete-pump",
     "diesel-30-concrete-pump",
     "diesel-40-concrete-pump",
     "diesel-50-concrete-pump",
@@ -100,6 +101,7 @@ SPRAYING = [
     "hydraulic-concrete-spraying-machine",
     "high-flow-hydraulic-concrete-spraying-machine",
     "m9-automatic-plaster-spraying-machine",
+    "m10-concrete-spraying-machine",
     "diesel-concrete-spraying-machine",
     "double-cylinder-plunger-mortar-spraying-machine",
     "type-311-mortar-spraying-machine",
@@ -114,6 +116,7 @@ NAMES = {
     "electric-low-pressure-40-concrete-pump": "Electric Low Pressure 40 Concrete Pump",
     "electric-40-concrete-pump": "Electric 40 Concrete Pump",
     "electric-80-concrete-pump": "Electric 80 Concrete Pump",
+    "diesel-20-concrete-pump": "20 Diesel Concrete Pump",
     "diesel-30-concrete-pump": "Diesel 30 Concrete Pump",
     "diesel-40-concrete-pump": "Diesel 40 Concrete Pump",
     "diesel-50-concrete-pump": "Diesel 50 Concrete Pump",
@@ -148,6 +151,7 @@ NAMES = {
     "hydraulic-concrete-spraying-machine": "Hydraulic Concrete Spraying Machine",
     "high-flow-hydraulic-concrete-spraying-machine": "High-Flow Hydraulic Concrete Spraying Machine",
     "m9-automatic-plaster-spraying-machine": "M9 Automatic Plaster Spraying Machine",
+    "m10-concrete-spraying-machine": "M10 Concrete Spraying Machine",
     "diesel-concrete-spraying-machine": "Diesel Concrete Spraying Machine",
     "double-cylinder-plunger-mortar-spraying-machine": "Double-Cylinder Plunger Mortar Spraying Machine",
     "type-311-mortar-spraying-machine": "Type 311 Mortar Spraying Machine",
@@ -409,7 +413,7 @@ def load_geo_blogs() -> list[dict]:
             out.append(
                 {
                     "slug": slug,
-                    "langs": ["en", "zh"],
+                    "langs": ["en"],
                     "image": image.get("src"),
                     "title": title,
                     "alt_en": (image.get("alt") or {}).get("en") or title,
@@ -420,7 +424,11 @@ def load_geo_blogs() -> list[dict]:
 
 
 def load_sourced_blogs() -> list[dict]:
-    """Ready sourced knowledge pages. English unless source.json sets indexLangs."""
+    """Ready sourced knowledge pages, limited to the languages the sitemap indexes.
+
+    source.json may still list indexLangs for the on-site language switcher, but
+    anything outside ``LANGS`` stays out of the sitemap and its hreflang set.
+    """
     out: list[dict] = []
     if not CONTENT_SOURCED.is_dir():
         return out
@@ -433,7 +441,7 @@ def load_sourced_blogs() -> list[dict]:
             continue
         slug = data.get("slug") or folder.name
         image = (data.get("image") or {}).get("src")
-        langs = [lang for lang in (data.get("indexLangs") or ["en"]) if lang in ("en", "zh")]
+        langs = [lang for lang in (data.get("indexLangs") or ["en"]) if lang in LANGS]
         if not langs:
             langs = ["en"]
         out.append({"slug": slug, "langs": langs, "image": image, "title": data.get("title") or slug})
@@ -457,7 +465,7 @@ def sitemap_entries() -> list[dict]:
         rest = f"/blog/{item['slug']}"
         if any(entry["rest"] == rest for entry in entries):
             continue
-        entries.append({"rest": rest, "langs": item.get("langs") or ["en", "zh"]})
+        entries.append({"rest": rest, "langs": ["en"]})
     return entries
 
 
@@ -882,9 +890,10 @@ def write_image_sitemap(base: str, slugs: list[str]) -> int:
 
 
 def drop_extra_sitemaps() -> None:
-    path = ROOT / "sitemap-pages.xml"
-    if path.exists():
-        path.unlink()
+    for name in ("sitemap-pages.xml", "knowledge-sitemap.xml", "product-sitemap.xml"):
+        path = ROOT / name
+        if path.exists():
+            path.unlink()
 
 
 SRC_DATA = Path(__file__).resolve().parents[1] / "src" / "data"
@@ -1075,14 +1084,13 @@ def write_llms_txt(base: str) -> int:
         "Spraying machines place mortar or concrete through a hose; they are not pipeline "
         "pumps. Spare parts are Xingtai wear replacements quoted after size confirmation, "
         "not OEM parts of other brands, with no published list price and no small-batch "
-        "retail. Equipment ships from Xingtai. This catalog is English and Chinese only; "
-        "Arabic, Portuguese and Russian UI routes are not independent indexed copies.",
+        "retail. Equipment ships from Xingtai. Only the English URLs are submitted for "
+        "indexing. Chinese, Arabic, Portuguese and Russian pages stay open for visitors "
+        "and point their canonical link at the English page.",
         "",
         "## Site",
         md_item("Home", en("/"), "English homepage for Pinjin Machinery."),
-        md_item("首页", zh("/"), "Chinese homepage."),
         md_item("Product catalog", en("/products"), "All published equipment categories."),
-        md_item("产品目录", zh("/products"), "中文产品目录."),
         "",
         "## Product categories",
     ]
@@ -1094,7 +1102,7 @@ def write_llms_txt(base: str) -> int:
             md_item(
                 title_en,
                 en(rest),
-                f"{note} Also [{title_zh}]({zh(rest)}).",
+                note,
             )
         )
 
@@ -1110,7 +1118,7 @@ def write_llms_txt(base: str) -> int:
                 md_item(
                     NAMES[slug],
                     en(rest),
-                    f"{note} Also [{NAMES[slug]} 中文]({zh(rest)}).",
+                    note,
                 )
             )
 
@@ -1122,7 +1130,6 @@ def write_llms_txt(base: str) -> int:
             en("/blog"),
             "Equipment and application guides taken from the Xingtai catalogue tables.",
         ),
-        md_item("知识中心", zh("/blog"), "中文知识索引."),
     ]
     missing_blogs = [slug for slug in BLOG_SLUGS if slug not in BLOG_TITLES]
     if missing_blogs:
@@ -1157,13 +1164,12 @@ def write_llms_txt(base: str) -> int:
             en("/contact"),
             "Request a quote by email or WhatsApp. Quotes follow published catalogue tables.",
         ),
-        md_item("联系我们", zh("/contact"), "中文询价页."),
         "",
         "## Sitemaps",
         md_item(
             "Page sitemap",
             f"{base}/sitemap.xml",
-            "Canonical English and Chinese page list.",
+            "Canonical English page list. Other languages are not submitted.",
         ),
         md_item(
             "Image sitemap",
@@ -1177,17 +1183,11 @@ def write_llms_txt(base: str) -> int:
             en("/product-selection-guide"),
             "Match a listed model to site distance, output, and power.",
         ),
-        md_item("选型指南", zh("/product-selection-guide"), "中文选型说明."),
         md_item("Factory", en("/factory"), "Xingtai factory pages."),
-        md_item("工厂", zh("/factory"), "邢台工厂中文页."),
         md_item("About", en("/about"), "Manufacturer identity for Hebei Pinjin Machinery."),
-        md_item("关于我们", zh("/about"), "中文公司介绍."),
         md_item("FAQ", en("/faq"), "Catalogue FAQ. Quotes only; no list price."),
-        md_item("常见问题", zh("/faq"), "中文 FAQ."),
         md_item("Applications", en("/solutions"), "Construction, infrastructure, spraying, industrial."),
-        md_item("应用场景", zh("/solutions"), "中文应用页."),
         md_item("Spraying applications", en("/solutions/spraying"), "Spraying jobs vs pipeline pumping."),
-        md_item("喷涂应用", zh("/solutions/spraying"), "中文喷涂应用."),
         "",
     ]
 

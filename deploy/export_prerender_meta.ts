@@ -444,8 +444,7 @@ for (const lang of languages.map((item) => item.code)) {
       rest,
       lang,
       url: `${SITE}${path}`,
-      canonicalUrl:
-        isBlogArticle && !zhBlogIndexed ? `${SITE}${loc('en', rest)}` : `${SITE}${path}`,
+      canonicalUrl: indexed ? `${SITE}${path}` : `${SITE}${loc('en', rest)}`,
       title: copy.title,
       description: copy.description,
       h1: copy.h1,

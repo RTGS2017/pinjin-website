@@ -81,10 +81,11 @@ export const selectionGuideItems: SelectionGuideItem[] = [
       zh: '选柴油泵还是电动泵？',
     },
     recommendation: {
-      en: 'No stable grid → diesel trailer or rural diesel. Stable power → Electric 20–80 / HBT series.',
-      zh: '电网不稳 → 柴油拖泵或农村柴油泵；供电稳定 → 电动20–80 / HBT 系列。',
+      en: 'No stable grid → 20 Diesel for 8–15 m³/h and vertical 20–60 m, or a larger diesel trailer / rural diesel. Stable power → Electric 20–80 / HBT series.',
+      zh: '电网不稳 → 8–15 m³/h、垂直 20–60 m 用 20 型柴油泵，更大距离用更大柴油拖泵或农村柴油泵；供电稳定 → 电动20–80 / HBT 系列。',
     },
     productSlugs: [
+      'diesel-20-concrete-pump',
       'diesel-40-concrete-pump',
       'electric-40-concrete-pump',
       'rural-diesel-concrete-pump',
@@ -133,8 +134,8 @@ export const selectionGuideItems: SelectionGuideItem[] = [
       zh: '需要砂浆、石膏或混凝土喷涂机？',
     },
     recommendation: {
-      en: 'Fine mortar ≤2 mm / 2 m³/h → Type 311. ≤6 mm / 3 m³/h on 380 V → Type 511. Same 3 m³/h window without 380 V → Type 511 diesel. Dual-motor 3–5 m³/h / ≤5 mm / 8 MPa → German type. Dual-motor plunger 4 m³/h / 8 MPa → double-cylinder plunger. Plaster ≤4 mm → M9. 380 V concrete/mortar ≤8 mm → hydraulic 5 m³/h or high-flow 7 m³/h. No grid at 5 m³/h → diesel concrete 5 m³/h / ≤6 mm. These are not trailer pumps.',
-      zh: '细砂浆 ≤2 mm / 2 m³/h → 311。≤6 mm / 3 m³/h 且有 380V → 511。同窗口无 380V → 511 柴油机。双电机 3–5 m³/h / ≤5 mm / 8 MPa → 德式机。双缸柱塞 4 m³/h / 8 MPa → 双缸柱塞式。石膏 ≤4 mm → M9。380V 混凝土/砂浆 ≤8 mm → 液压 5 m³/h 或大流量 7 m³/h。无电网且 5 m³/h → 柴油混凝土 5 m³/h / ≤6 mm。它们不是拖式泵。',
+      en: 'Fine mortar ≤2 mm / 2 m³/h → Type 311. ≤6 mm / 3 m³/h on 380 V → Type 511. Same 3 m³/h window without 380 V → Type 511 diesel. Dual-motor 3–5 m³/h / ≤5 mm / 8 MPa → German type. Dual-motor plunger 4 m³/h / 8 MPa → double-cylinder plunger. Plaster ≤4 mm → M9. Concrete spray at 30 L/min, aggregate 6 mm and 220/380 V → M10 (no distance is printed on that sheet). 380 V concrete/mortar ≤8 mm → hydraulic 5 m³/h or high-flow 7 m³/h. No grid at 5 m³/h → diesel concrete 5 m³/h / ≤6 mm. These are not trailer pumps.',
+      zh: '细砂浆 ≤2 mm / 2 m³/h → 311。≤6 mm / 3 m³/h 且有 380V → 511。同窗口无 380V → 511 柴油机。双电机 3–5 m³/h / ≤5 mm / 8 MPa → 德式机。双缸柱塞 4 m³/h / 8 MPa → 双缸柱塞式。石膏 ≤4 mm → M9。30 L/min、骨料 6 mm、220/380V 的混凝土喷涂 → M10（该页没有印输送距离）。380V 混凝土/砂浆 ≤8 mm → 液压 5 m³/h 或大流量 7 m³/h。无电网且 5 m³/h → 柴油混凝土 5 m³/h / ≤6 mm。它们不是拖式泵。',
     },
     productSlugs: [
       'type-311-mortar-spraying-machine',
@@ -145,11 +146,12 @@ export const selectionGuideItems: SelectionGuideItem[] = [
       'hydraulic-concrete-spraying-machine',
       'high-flow-hydraulic-concrete-spraying-machine',
       'm9-automatic-plaster-spraying-machine',
+      'm10-concrete-spraying-machine',
       'diesel-concrete-spraying-machine',
     ],
     rationale: {
-      en: 'M9 lists 30 L/min, 25 mm hose and ≤4 mm. German type lists 7.5/9 kW, 3–5 m³/h and ≤5 mm. Hydraulic rows list 5 or 7 m³/h and ≤8 mm. Type 511 diesel lists 3 m³/h on a diesel engine. Diesel concrete lists 28/32 HP, 5 m³/h and ≤6 mm.',
-      zh: 'M9 目录 30 L/min、管径 25 mm、粒径 ≤4 mm。德式机 7.5/9 kW、3–5 m³/h、≤5 mm。液压行 5 或 7 m³/h、≤8 mm。511 柴油行 3 m³/h。柴油混凝土行 28/32 HP、5 m³/h、≤6 mm。',
+      en: 'M9 lists 30 L/min, 25 mm hose and ≤4 mm. M10 lists 30 L/min, 3 kW, aggregate 6 mm and does not print a distance. German type lists 7.5/9 kW, 3–5 m³/h and ≤5 mm. Hydraulic rows list 5 or 7 m³/h and ≤8 mm. Type 511 diesel lists 3 m³/h on a diesel engine. Diesel concrete lists 28/32 HP, 5 m³/h and ≤6 mm.',
+      zh: 'M9 目录 30 L/min、管径 25 mm、粒径 ≤4 mm。M10 目录 30 L/min、3 kW、骨料 6 mm，没有印输送距离。德式机 7.5/9 kW、3–5 m³/h、≤5 mm。液压行 5 或 7 m³/h、≤8 mm。511 柴油行 3 m³/h。柴油混凝土行 28/32 HP、5 m³/h、≤6 mm。',
     },
   },
 ];

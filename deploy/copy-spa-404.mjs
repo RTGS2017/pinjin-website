@@ -540,8 +540,8 @@ writeFileSync(join(distDir, '.nojekyll'), '');
 const pagesXml = readFileSync(sitemapXml, 'utf8');
 const locs = [...pagesXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 const uniqueLocs = [...new Set(locs)];
-if (uniqueLocs.length < 130 || uniqueLocs.length > 2500) {
-  console.error(`sitemap.xml loc count ${uniqueLocs.length} (expected en+zh pages plus bilingual geo articles)`);
+if (uniqueLocs.length < 60 || uniqueLocs.length > 2500) {
+  console.error(`sitemap.xml loc count ${uniqueLocs.length} (expected English catalogue and blog pages)`);
   process.exit(1);
 }
 const sitemapPaths = uniqueLocs.map((loc) => new URL(loc).pathname);
@@ -549,53 +549,32 @@ if (sitemapPaths.some((path) => !path.endsWith('/'))) {
   console.error('sitemap locs must use trailing slashes so GitHub Pages returns HTTP 200');
   process.exit(1);
 }
-if (sitemapPaths.some((path) => path.startsWith('/pt/') || path.startsWith('/ar/') || path.startsWith('/ru/'))) {
-  console.error('sitemap.xml must not list pt/ar/ru until those locales have independent copy');
-  process.exit(1);
-}
-const zhBlogArticles = sitemapPaths.filter((path) => /^\/zh\/blog\/.+/.test(path));
-const geoRoots = ['knowledge', 'buying', 'applications', 'parts', 'knowledge-b', 'buying-b', 'applications-b', 'parts-b', 'knowledge-c', 'buying-c', 'applications-c', 'parts-c'];
-function geoArticleIndexesZh(slug) {
-  for (const folder of geoRoots) {
-    const file = join(root, 'content', 'geo-articles', folder, `${slug}.json`);
-    if (!existsSync(file)) continue;
-    const data = JSON.parse(readFileSync(file, 'utf8'));
-    return Boolean(data?.title?.zh && data?.directAnswer?.zh && Array.isArray(data.sections) && data.sections.length > 0);
-  }
-  return false;
-}
-const zhBlogBlocked = zhBlogArticles.filter((pathname) => {
-  const slug = pathname.replace(/^\/zh\/blog\//, '').replace(/\/$/, '');
-  if (geoArticleIndexesZh(slug)) return false;
-  const srcPath = join(root, 'content', 'sourced', slug, 'source.json');
-  if (!existsSync(srcPath)) return true;
-  const data = JSON.parse(readFileSync(srcPath, 'utf8'));
-  return !Array.isArray(data.indexLangs) || !data.indexLangs.includes('zh');
-});
-if (zhBlogBlocked.length > 0) {
-  console.error(`sitemap.xml lists zh blog articles without indexLangs zh: ${zhBlogBlocked.slice(0, 5).join(', ')}`);
+if (sitemapPaths.some((path) => /^\/(pt|ar|ru|zh)\//.test(path))) {
+  console.error('sitemap.xml must list English URLs only');
   process.exit(1);
 }
 const enBlogArticles = sitemapPaths.filter((path) => /^\/en\/blog\/.+/.test(path));
-if (enBlogArticles.length < 20) {
-  console.error(`sitemap.xml expected EN blog articles, got ${enBlogArticles.length}`);
+if (enBlogArticles.length < 10) {
+  console.error(`sitemap.xml expected the English catalogue guides, got ${enBlogArticles.length}`);
   process.exit(1);
 }
-if (!sitemapPaths.includes('/en/blog/concrete-pump-priming-grout-lubrication/')) {
-  console.error('sitemap.xml missing new EN blog /en/blog/concrete-pump-priming-grout-lubrication/');
+if (!sitemapPaths.includes('/en/blog/electric-15-concrete-pump-applications/')) {
+  console.error('sitemap.xml missing /en/blog/electric-15-concrete-pump-applications/');
   process.exit(1);
 }
-for (const lang of ['en', 'zh']) {
-if (!sitemapPaths.some((path) => path === `/${lang}/` || path.startsWith(`/${lang}/`))) {
-    console.error(`sitemap.xml missing ${lang} URLs`);
-    process.exit(1);
-  }
+if (!sitemapPaths.some((path) => path === '/en/' || path.startsWith('/en/'))) {
+  console.error('sitemap.xml missing English URLs');
+  process.exit(1);
 }
-for (const token of ['hreflang="en"', 'hreflang="zh-CN"', 'hreflang="x-default"']) {
+for (const token of ['hreflang="en"', 'hreflang="x-default"']) {
   if (!pagesXml.includes(token)) {
     console.error(`sitemap.xml missing ${token}`);
     process.exit(1);
   }
+}
+if (pagesXml.includes('hreflang="zh-CN"') || pagesXml.includes('hreflang="ar"')) {
+  console.error('sitemap.xml must not advertise non-English hreflang');
+  process.exit(1);
 }
 
 const productShell = join(distDir, 'en', 'products', 'electric-20-concrete-pump', 'index.html');
@@ -609,8 +588,8 @@ if (!productTitle || productTitle === HOME_TITLE) {
   console.error(`product shell still has homepage title: ${productTitle}`);
   process.exit(1);
 }
-if (!productHtml.includes('hreflang="zh-CN"') || !productHtml.includes('hreflang="en"') || !productHtml.includes('hreflang="x-default"')) {
-  console.error('product shell missing en/zh hreflang cluster');
+if (productHtml.includes('hreflang="zh-CN"') || !productHtml.includes('hreflang="en"') || !productHtml.includes('hreflang="x-default"')) {
+  console.error('product shell must advertise only the English hreflang cluster');
   process.exit(1);
 }
 if (
@@ -820,38 +799,38 @@ if (!arHtml.includes('name="robots" content="noindex, follow"')) {
   console.error('/ar/products must be noindex until Arabic product copy is independent');
   process.exit(1);
 }
-if (!/rel="canonical" href="https:\/\/pinjinpump\.com\/ar\/products\/"/.test(arHtml)) {
-  console.error('/ar/products canonical must be self-referencing');
+if (!/rel="canonical" href="https:\/\/pinjinpump\.com\/en\/products\/"/.test(arHtml)) {
+  console.error('/ar/products canonical must point at the English products page');
   process.exit(1);
 }
 
-const primingEn = join(distDir, 'en', 'blog', 'concrete-pump-priming-grout-lubrication', 'index.html');
-if (!existsSync(primingEn)) {
-  console.error('missing EN blog shell /en/blog/concrete-pump-priming-grout-lubrication/');
+const guideEn = join(distDir, 'en', 'blog', 'electric-15-concrete-pump-applications', 'index.html');
+if (!existsSync(guideEn)) {
+  console.error('missing EN blog shell /en/blog/electric-15-concrete-pump-applications/');
   process.exit(1);
 }
-const primingEnHtml = readFileSync(primingEn, 'utf8');
-if (!primingEnHtml.includes('name="robots" content="index, follow"')) {
-  console.error('EN sourced blog must be index, follow');
+const guideEnHtml = readFileSync(guideEn, 'utf8');
+if (!guideEnHtml.includes('name="robots" content="index, follow"')) {
+  console.error('EN catalogue guide must be index, follow');
   process.exit(1);
 }
-if (!/rel="canonical" href="https:\/\/pinjinpump\.com\/en\/blog\/concrete-pump-priming-grout-lubrication\/"/.test(primingEnHtml)) {
-  console.error('EN sourced blog canonical must be the English URL');
+if (!/rel="canonical" href="https:\/\/pinjinpump\.com\/en\/blog\/electric-15-concrete-pump-applications\/"/.test(guideEnHtml)) {
+  console.error('EN catalogue guide canonical must be the English URL');
   process.exit(1);
 }
 
-const primingZh = join(distDir, 'zh', 'blog', 'concrete-pump-priming-grout-lubrication', 'index.html');
-if (!existsSync(primingZh)) {
-  console.error('missing ZH blog shell /zh/blog/concrete-pump-priming-grout-lubrication/');
+const guideZh = join(distDir, 'zh', 'blog', 'electric-15-concrete-pump-applications', 'index.html');
+if (!existsSync(guideZh)) {
+  console.error('missing ZH blog shell /zh/blog/electric-15-concrete-pump-applications/');
   process.exit(1);
 }
-const primingZhHtml = readFileSync(primingZh, 'utf8');
-if (!primingZhHtml.includes('name="robots" content="noindex, follow"')) {
-  console.error('ZH sourced blog must be noindex, follow');
+const guideZhHtml = readFileSync(guideZh, 'utf8');
+if (!guideZhHtml.includes('name="robots" content="noindex, follow"')) {
+  console.error('ZH catalogue guide must be noindex, follow');
   process.exit(1);
 }
-if (!/rel="canonical" href="https:\/\/pinjinpump\.com\/en\/blog\/concrete-pump-priming-grout-lubrication\/"/.test(primingZhHtml)) {
-  console.error('ZH sourced blog canonical must point to the English URL');
+if (!/rel="canonical" href="https:\/\/pinjinpump\.com\/en\/blog\/electric-15-concrete-pump-applications\/"/.test(guideZhHtml)) {
+  console.error('ZH catalogue guide canonical must point to the English URL');
   process.exit(1);
 }
 

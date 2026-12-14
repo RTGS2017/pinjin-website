@@ -41,8 +41,8 @@ export const siteFaqs: FaqItem[] = [
       zh: '品锦主要生产哪些产品？',
     },
     answer: {
-      en: 'Pinjin manufactures four catalogue groups plus pipeline spare parts: electric concrete pumps, diesel concrete pumps, mixer pumps, spraying machines, and replacement pipes, elbows, clamps and hoses. Typical electric models include Electric 15 / 20 / 40 / 50 / 60 / 80 and HBT8018 / HBT80-16. Diesel models include Diesel 30–120, LZ-60 / LZ-80, Tractor-Driven 4100 and rural diesel pumps. Mixer pumps include an electric integrated unit and a diesel mixer-integrated pump. Spraying machines include two 380 V hydraulic concrete sprayers (5 m³/h and 7 m³/h), M9 automatic plaster (30 L/min) and a diesel concrete sprayer (5 m³/h). Spare parts are quoted after the pump model, diameter and quantity are confirmed; they are not sold in small batches. A mixing plant, boom pump or rebar line is not listed on this website.',
-      zh: '品锦目录分为四类再加管路配件：电动混凝土泵、柴油混凝土泵、搅拌泵、喷涂机，以及输送管、弯管、管卡与胶管替换件。电动典型型号包括电动15 / 20 / 40 / 50 / 60 / 80 以及 HBT8018 / HBT80-16。柴油包括柴油30–120、LZ-60 / LZ-80、拖拉机带动4100与农村柴油泵。搅拌泵包括电动一体机与柴油搅拌泵一体机。喷涂机包括两台 380V 液压混凝土喷涂机（5 m³/h 与 7 m³/h）、M9 全自动石膏喷涂机（30 L/min）与柴油混凝土喷涂机（5 m³/h）。配件在确认泵型号、管径与数量后报价，不支持小批量发货。本站未列出搅拌站、臂架泵或钢筋设备产品线。',
+      en: 'Pinjin manufactures four catalogue groups plus pipeline spare parts: electric concrete pumps, diesel concrete pumps, mixer pumps, spraying machines, and replacement pipes, elbows, clamps and hoses. Typical electric models include Electric 15 / 20 / 40 / 50 / 60 / 80 and HBT8018 / HBT80-16. Diesel models include the 20 Diesel (4102 / 37 kW, 8–15 m³/h), Diesel 30–120, LZ-60 / LZ-80, Tractor-Driven 4100 and rural diesel pumps. Mixer pumps include an electric integrated unit and a diesel mixer-integrated pump. Spraying machines include two 380 V hydraulic concrete sprayers (5 m³/h and 7 m³/h), M9 automatic plaster (30 L/min), the M10 concrete spraying machine (220/380 V, 3 kW, 30 L/min, aggregate 6 mm) and a diesel concrete sprayer (5 m³/h). Spare parts are quoted after the pump model, diameter and quantity are confirmed; they are not sold in small batches. A mixing plant, boom pump or rebar line is not listed on this website.',
+      zh: '品锦目录分为四类再加管路配件：电动混凝土泵、柴油混凝土泵、搅拌泵、喷涂机，以及输送管、弯管、管卡与胶管替换件。电动典型型号包括电动15 / 20 / 40 / 50 / 60 / 80 以及 HBT8018 / HBT80-16。柴油包括 20 型柴油泵（4102 / 37 kW、8–15 m³/h）、柴油30–120、LZ-60 / LZ-80、拖拉机带动4100与农村柴油泵。搅拌泵包括电动一体机与柴油搅拌泵一体机。喷涂机包括两台 380V 液压混凝土喷涂机（5 m³/h 与 7 m³/h）、M9 全自动石膏喷涂机（30 L/min）、M10 混凝土喷涂机（220/380V、3 kW、30 L/min、骨料 6 mm）与柴油混凝土喷涂机（5 m³/h）。配件在确认泵型号、管径与数量后报价，不支持小批量发货。本站未列出搅拌站、臂架泵或钢筋设备产品线。',
     },
   },
   {
@@ -96,8 +96,8 @@ export const siteFaqs: FaqItem[] = [
       zh: '哪些品锦型号适合小型混凝土输送工况？',
     },
     answer: {
-      en: 'For compact transfer needs, start with Electric 15 (8–10 m³/h, 60–80 m horizontal, 450 kg), Electric 10 Series, Tractor-Driven 4100 or the rural diesel pump. These models are lighter than Electric 80 / Diesel 120 class pumps and easier to position on constrained sites.',
-      zh: '紧凑输送可优先看电动15（8–10 m³/h，水平 60–80 m，重量 450 kg）、电动10系列、拖拉机带动4100或农村柴油泵。相对电动80 / 柴油120 一类更轻便，适合场地受限工况。',
+      en: 'For compact transfer needs, start with Electric 15 (8–10 m³/h, 60–80 m horizontal, 450 kg), Electric 10 Series, Tractor-Driven 4100 or the rural diesel pump. When the job is a diesel trailer at 8–15 m³/h, 16 MPa and vertical 20–60 m, open the 20 Diesel Concrete Pump (4102 / 37 kW, 1500 kg) instead of Diesel 30. These models are lighter than Electric 80 / Diesel 120 class pumps.',
+      zh: '紧凑输送可优先看电动15（8–10 m³/h，水平 60–80 m，重量 450 kg）、电动10系列、拖拉机带动4100或农村柴油泵。若是 8–15 m³/h、16 MPa、垂直 20–60 m 的柴油拖泵，请打开 20 型柴油混凝土泵（4102 / 37 kW、1500 kg），不要直接用柴油30。这些型号比电动80 / 柴油120 更轻。',
     },
   },
   {

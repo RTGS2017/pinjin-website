@@ -9,7 +9,7 @@ import { SceneFrame } from './homeScroll';
 const ITEMS = selectionGuideItems.slice(0, 5);
 
 export function SceneSelection() {
-  const { t, tx } = useI18n();
+  const { lang, t, tx } = useI18n();
   const [active, setActive] = useState(0);
   const current = ITEMS[active] ?? ITEMS[0];
 
@@ -21,8 +21,10 @@ export function SceneSelection() {
       <h2 className="mt-3 heading-display max-w-3xl text-3xl sm:text-4xl lg:text-5xl">
         {t.selectionGuide.title}
       </h2>
-      <p className="mt-4 max-w-2xl text-base text-text-secondary sm:text-lg">
-        {t.selectionGuide.subtitle} {t.page.selectionIntro}
+      <p className="mt-4 max-w-2xl whitespace-pre-line text-base text-text-secondary sm:text-lg">
+        {lang === 'zh'
+          ? homeCopy.selectionSectionBody.zh
+          : `${t.selectionGuide.subtitle} ${t.page.selectionIntro}`}
       </p>
 
       <div className="mt-10 hidden gap-8 lg:grid lg:grid-cols-12">

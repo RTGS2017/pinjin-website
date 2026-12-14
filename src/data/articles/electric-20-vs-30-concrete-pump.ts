@@ -3,94 +3,107 @@ import type { LocalizedText } from '@/i18n/types';
 
 const L = (en: string, zh: string): LocalizedText => ({ en, zh });
 
-/**
- * Workshop comparison of Electric 20 vs Electric 30.
- * Numbers only from the published Xingtai catalogue. No cylinder bore/stroke.
- */
 export const article: BlogPost = {
   slug: 'electric-20-vs-30-concrete-pump',
-  title: { en: "Alternating current — Transmission, distribution, and domestic power supply / AC power supply frequencies / Effects at high frequencies / Formulation", zh: "电动20与电动30混凝土泵对比：Alternating current（Transmission, distribution, and domestic power supply / AC power supply frequencies / Effects at high frequencies / Formulation）", pt: "Electric 20 vs Electric 30 Concrete Pump: Alternating current — Transmission, distribution, and domestic power supply / AC power supply frequencies / Effects at high frequencies / Formulation", ar: "Electric 20 vs Electric 30 Concrete Pump: Alternating current — Transmission, distribution, and domestic power supply / AC power supply frequencies / Effects at high frequencies / Formulation", ru: "Electric 20 vs Electric 30 Concrete Pump: Alternating current — Transmission, distribution, and domestic power supply / AC power supply frequencies / Effects at high frequencies / Formulation" },
-  seoTitle: { en: "Alternating current — Transmission, distribution, and domestic power supply", zh: "Alternating current：Transmission, distribution, and domestic power supply", pt: "Alternating current — Transmission, distribution, and domestic power supply", ar: "Alternating current — Transmission, distribution, and domestic power supply", ru: "Alternating current — Transmission, distribution, and domestic power supply" },
-  description: { en: "“Transmission, distribution, and domestic power supply” is background. An enquiry for Electric 20 vs Electric 30 Concrete Pump still uses the cells already written. Printed cells already on this page: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", zh: "「Transmission, distribution, and domestic power supply」是背景。电动20与电动30混凝土泵对比的询价仍看已经写下的单元格。本页已经印出的读数：8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg。", pt: "“Transmission, distribution, and domestic power supply” é contexto. Um pedido sobre Electric 20 vs Electric 30 Concrete Pump continua a usar as casas já escritas. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ar: "«Transmission, distribution, and domestic power supply» خلفية. طلب Electric 20 vs Electric 30 Concrete Pump يبقى على الخلايا المكتوبة من قبل. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ru: "“Transmission, distribution, and domestic power supply” — фон. Запрос по Electric 20 vs Electric 30 Concrete Pump по-прежнему смотрит на уже записанные клетки. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg." },
+  title: L(
+    'Electric 20 vs Electric 30 Concrete Pump: Hopper, Pressure and Catalogue Distance',
+    '电动20型与电动30型：料斗、压力和目录距离',
+  ),
+  seoTitle: L(
+    'Electric 20 vs Electric 30: Different Pressure and Distance',
+    '电动20型对比电动30型：压力和距离不同',
+  ),
+  description: L(
+    'Electric 20 is 22 kW, 8–10 m³/h, 10 MPa and 120 m / 40 m. Electric 30 is 30 kW, 12–15 m³/h, 20 MPa, with fine stone at 60 m / 180 m. Same factory, different rows.',
+    '电动20型是22 kW、8–10 m³/h、10 MPa、120 m / 40 m。电动30型是30 kW、12–15 m³/h、20 MPa，细石为60 m / 180 m。同一工厂，两行不同。',
+  ),
   category: 'product-guide',
-  date: '2026-08-29',
-  keywords: [
-    'compare concrete pump models',
-    'electric 20 concrete pump',
-    'electric 30 concrete pump',
-  ],
-  relatedProductSlugs: [
-    'electric-20-concrete-pump',
-    'electric-30-concrete-pump',
-    'electric-15-concrete-pump',
-  ],
-  relatedArticleSlugs: [
-    'concrete-pump-motor-kw-vs-output',
-    'concrete-pump-output-m3h-guide',
-    'trailer-concrete-pump-towing-chassis',
-  ],
+  date: '2026-09-05',
+  dateModified: '2026-10-16',
+  keywords: ['electric 20 vs electric 30', 'electric 20 concrete pump', 'electric 30 concrete pump'],
+  primaryKeyword: 'electric 20 vs electric 30 concrete pump',
+  relatedProductSlugs: ['electric-20-concrete-pump', 'electric-30-concrete-pump', 'electric-15-concrete-pump'],
+  relatedArticleSlugs: ['electric-15-concrete-pump-applications', 'concrete-pump-pipe-dn-selection'],
   relatedPaths: [
-    {
-      href: '/products/electric-concrete-pumps',
-      label: L('Electric concrete pump catalogue', '电动混凝土泵目录'),
-    },
-    {
-      href: '/solutions/construction',
-      label: L('Construction pumping solutions', '建筑泵送方案'),
-    },
-    {
-      href: '/contact',
-      label: L('Contact the Xingtai factory', '联系邢台工厂'),
-    },
-    {
-      href: '/blog/concrete-pump-output-m3h-guide',
-      label: L(
-        'Concrete pump output: how many m³/h do you need?',
-        '混凝土泵输送量需要多少立方米每小时',
-      ),
-    },
+    { href: '/products/electric-20-concrete-pump', label: L('Electric 20 product page', '电动20型产品页') },
+    { href: '/products/electric-30-concrete-pump', label: L('Electric 30 product page', '电动30型产品页') },
+    { href: '/contact', label: L('Inquire with both measurements', '带上两组尺寸询价') },
   ],
+  indexLangs: ['en'],
+  answerBlock: {
+    what: L(
+      'Electric 20 and Electric 30 are separate Xingtai rows. The 20 is a lower-pressure, longer-horizontal compact trailer pump. The 30 raises output, pressure, and the fine-stone vertical cell.',
+      '电动20型和电动30型是邢台的两行。20型压力更低、水平更长，是紧凑拖泵。30型提高了输送量、压力和细石垂直格。',
+    ),
+    who: L(
+      'Buyers choosing between the 22 kW row and the 30 kW row for a building line that already has power.',
+      '工地已有电源、要在22 kW和30 kW两行之间选择的买家。',
+    ),
+    factors: [
+      L('Electric 20 hopper 0.25 m³, weight 900 kg, pipe 80 mm', '电动20型料斗0.25 m³、900 kg、管径80 mm'),
+      L('Electric 30 hopper 0.3 m³, weight 1200 kg, aggregate ≤ 3 cm', '电动30型料斗0.3 m³、1200 kg、骨料≤3 cm'),
+      L('Output bands do not overlap: 8–10 vs 12–15 m³/h', '输送量不重叠：8–10 对 12–15 m³/h'),
+    ],
+    relatedModels: ['electric-20-concrete-pump', 'electric-30-concrete-pump'],
+  },
   content: [
     {
-      heading: { en: "Transmission, distribution, and domestic power supply", zh: "Transmission, distribution, and domestic power supply", pt: "Transmission, distribution, and domestic power supply", ar: "Transmission, distribution, and domestic power supply", ru: "Transmission, distribution, and domestic power supply" },
+      heading: L('Read the two rows side by side', '把两行并排来读'),
       paragraphs: [
-        { en: "“Transmission, distribution, and domestic power supply” is background. An enquiry for Electric 20 vs Electric 30 Concrete Pump still uses the cells already written. Printed cells already on this page: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", zh: "「Transmission, distribution, and domestic power supply」是背景。电动20与电动30混凝土泵对比的询价仍看已经写下的单元格。本页已经印出的读数：8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg。", pt: "“Transmission, distribution, and domestic power supply” é contexto. Um pedido sobre Electric 20 vs Electric 30 Concrete Pump continua a usar as casas já escritas. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ar: "«Transmission, distribution, and domestic power supply» خلفية. طلب Electric 20 vs Electric 30 Concrete Pump يبقى على الخلايا المكتوبة من قبل. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ru: "“Transmission, distribution, and domestic power supply” — фон. Запрос по Electric 20 vs Electric 30 Concrete Pump по-прежнему смотрит на уже записанные клетки. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg." },
-        { en: "Electric 20 vs Electric 30 Concrete Pump: Hopper, Pressure and Catalogue Distance", zh: "品锦电动20与电动30拖式泵车间对照：料斗、出口压力、输送量与邢台工厂已公布的输送距离。", pt: "As casas em branco nesta página continuam em branco. “Transmission, distribution, and domestic power supply” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Transmission, distribution, and domestic power supply» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Transmission, distribution, and domestic power supply” их не заполняет." },
+        L(
+          'Hebei Pinjin Machinery lists both machines in Xingtai. Electric 20: 22 kW, 8–10 m³/h, 10 MPa, hopper 0.25 m³, 120 m horizontal / 40 m vertical, pipe 80 mm, aggregate 1–2 cm, 2800 × 1300 × 1500 mm, 900 kg.',
+          '河北品锦机械在邢台同时列出这两台。电动20型：22 kW、8–10 m³/h、10 MPa、料斗0.25 m³、水平120 m / 垂直40 m、管径80 mm、骨料1–2 cm、2800 × 1300 × 1500 mm、900 kg。',
+        ),
+        L(
+          'Electric 30: 30 kW, 12–15 m³/h, 20 MPa, hopper 0.3 m³, fine stone 60 m horizontal / 180 m vertical, aggregate-13 distance 20 m / 60 m, aggregate ≤ 3 cm, 3300 × 1500 × 1500 mm, 1200 kg.',
+          '电动30型：30 kW、12–15 m³/h、20 MPa、料斗0.3 m³、细石水平60 m / 垂直180 m、13骨料距离20 m / 60 m、骨料≤3 cm、3300 × 1500 × 1500 mm、1200 kg。',
+        ),
       ],
       image: {
-        src: "/images/articles/electric-20-vs-30-concrete-pump/Nuvola_apps_ksim.png",
-        alt: { en: "Figure from the source page about Alternating current", zh: "来源页插图：Alternating current", pt: "Figura da página de origem sobre Alternating current", ar: "صورة من صفحة المصدر عن Alternating current", ru: "Иллюстрация со страницы-источника: Alternating current" },
-        caption: { en: "Image from the source page: https://en.wikipedia.org/wiki/Alternating_current", zh: "图片来自来源页：https://en.wikipedia.org/wiki/Alternating_current", pt: "Imagem da página de origem: https://en.wikipedia.org/wiki/Alternating_current", ar: "صورة من صفحة المصدر: https://en.wikipedia.org/wiki/Alternating_current", ru: "Изображение со страницы-источника: https://en.wikipedia.org/wiki/Alternating_current" },
+        src: '/images/factory/pinjin-concrete-pump-manufacturing.webp',
+        alt: L(
+          'Hebei Pinjin Machinery concrete pump shop in Xingtai',
+          '河北品锦机械邢台混凝土泵车间',
+        ),
       },
     },
     {
-      heading: { en: "AC power supply frequencies", zh: "AC power supply frequencies", pt: "AC power supply frequencies", ar: "AC power supply frequencies", ru: "AC power supply frequencies" },
+      heading: L('The horizontal winner is not the vertical winner', '水平更长的那台，垂直不一定更高'),
       paragraphs: [
-        { en: "Read “AC power supply frequencies” as context from the source. It is not a new nameplate for Electric 20 vs Electric 30 Concrete Pump. No added figure is taken from that chapter.", zh: "「AC power supply frequencies」只作来源页上的背景，不是给电动20与电动30混凝土泵对比新造的铭牌。这一节不另加数字。", pt: "Leia “AC power supply frequencies” como contexto da origem. Não é uma placa nova para Electric 20 vs Electric 30 Concrete Pump. Esse capítulo não acrescenta valor.", ar: "«AC power supply frequencies» سياق من صفحة المصدر فقط، وليس لوحة جديدة لـ Electric 20 vs Electric 30 Concrete Pump. هذا الفصل لا يضيف رقمًا.", ru: "“AC power supply frequencies” — только контекст источника, а не новая табличка для Electric 20 vs Electric 30 Concrete Pump. Эта глава не добавляет цифру." },
+        L(
+          'Electric 20 publishes the longer horizontal cell, 120 m, and the shorter vertical cell, 40 m. Electric 30 publishes 60 m horizontal and 180 m vertical on fine stone. A tall secondary structure with a short yard can fit the 30 even though its horizontal number is smaller.',
+          '电动20型公布的水平格更长，是120 m，垂直格更短，是40 m。电动30型细石是水平60 m、垂直180 m。院子短、竖向高的二次结构，可能更靠近30型，尽管它的水平数字更小。',
+        ),
+        L(
+          'Pressure is also a different cell: 10 MPa on the 20, 20 MPa on the 30. Do not copy one into the other.',
+          '压力也是不同的格子：20型是10 MPa，30型是20 MPa。不要把一个抄到另一个上。',
+        ),
       ],
     },
     {
-      heading: { en: "Effects at high frequencies", zh: "Effects at high frequencies", pt: "Effects at high frequencies", ar: "Effects at high frequencies", ru: "Effects at high frequencies" },
+      heading: L('Pipe and stone stay on their own row', '管子和石子各归各的行'),
       paragraphs: [
-        { en: "Opening the source at “Effects at high frequencies” means reading that page, not a second catalogue for Electric 20 vs Electric 30 Concrete Pump. No added figure is taken from that chapter.", zh: "翻到来源页的「Effects at high frequencies」，读的是那一页，不是电动20与电动30混凝土泵对比的第二份目录。这一节不另加数字。", pt: "Abrir a origem em “Effects at high frequencies” é ler essa página, não um segundo catálogo de Electric 20 vs Electric 30 Concrete Pump. Esse capítulo não acrescenta valor.", ar: "فتح المصدر عند «Effects at high frequencies» يعني قراءة تلك الصفحة، لا كتالوجًا ثانيًا لـ Electric 20 vs Electric 30 Concrete Pump. هذا الفصل لا يضيف رقمًا.", ru: "Открыть источник на “Effects at high frequencies” значит читать ту страницу, а не второй каталог Electric 20 vs Electric 30 Concrete Pump. Эта глава не добавляет цифру." },
+        L(
+          'Electric 20 prints an 80 mm pipe and 1–2 cm aggregate. Electric 30 prints aggregate up to 3 cm and a separate, shorter distance once the stone is the 13 mm grade. If the mix is coarser than 1–2 cm, the Electric 20 row is the wrong place to start.',
+          '电动20型印的是80 mm管和1–2 cm骨料。电动30型印的骨料到3 cm，一旦石子到13 mm这一档，距离是另一组更短的数字。拌合料粗于1–2 cm时，不该从电动20型起步。',
+        ),
       ],
     },
-    {
-      heading: { en: "Formulation", zh: "Formulation", pt: "Formulation", ar: "Formulation", ru: "Formulation" },
-      paragraphs: [
-        { en: "“Formulation” is a chapter on the source page. It does not rename Electric 20 vs Electric 30 Concrete Pump. Printed cells already on this page: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", zh: "「Formulation」是来源页自己的章节，不会把电动20与电动30混凝土泵对比改成另一条目录。本页已经印出的读数：8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg。", pt: "“Formulation” é um capítulo da página de origem. Não muda o nome de Electric 20 vs Electric 30 Concrete Pump. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ar: "«Formulation» فصل في صفحة المصدر. لا يغيّر اسم Electric 20 vs Electric 30 Concrete Pump. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ru: "“Formulation” — глава на странице-источнике. Она не переименовывает Electric 20 vs Electric 30 Concrete Pump. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg." },
-        { en: "Blank cells on this page stay blank. “Formulation” does not fill them.", zh: "本页没写出来的格子继续空着。「Formulation」不去填它们。", pt: "As casas em branco nesta página continuam em branco. “Formulation” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Formulation» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Formulation” их не заполняет." },
-      ],
-    }
   ],
   faqs: [
     {
-      question: { en: "Does “Transmission, distribution, and domestic power supply” add a cell to Electric 20 vs Electric 30 Concrete Pump?", zh: "「Transmission, distribution, and domestic power supply」会给电动20与电动30混凝土泵对比增加单元格吗？", pt: "“Transmission, distribution, and domestic power supply” acrescenta uma casa a Electric 20 vs Electric 30 Concrete Pump?", ar: "هل يضيف «Transmission, distribution, and domestic power supply» خانة إلى Electric 20 vs Electric 30 Concrete Pump؟", ru: "Добавляет ли “Transmission, distribution, and domestic power supply” клетку к Electric 20 vs Electric 30 Concrete Pump?" },
-      answer: { en: "No. Electric 20 vs Electric 30 Concrete Pump: Hopper, Pressure and Catalogue Distance", zh: "不会。品锦电动20与电动30拖式泵车间对照：料斗、出口压力、输送量与邢台工厂已公布的输送距离。", pt: "Não. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ar: "لا. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg.", ru: "Нет. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 15 kW, 450 kg." },
+      question: L('Do both pumps move 8–10 m³/h?', '两台都是8–10 m³/h吗？'),
+      answer: L(
+        'Only Electric 20 lists 8–10 m³/h. Electric 30 lists 12–15 m³/h.',
+        '只有电动20型是8–10 m³/h。电动30型是12–15 m³/h。',
+      ),
     },
     {
-      question: { en: "Can “AC power supply frequencies” fill a blank cell for Electric 20 vs Electric 30 Concrete Pump?", zh: "「AC power supply frequencies」能补上电动20与电动30混凝土泵对比的空白格吗？", pt: "“AC power supply frequencies” pode preencher uma casa em branco de Electric 20 vs Electric 30 Concrete Pump?", ar: "هل يستطيع «AC power supply frequencies» ملء خانة فارغة لـ Electric 20 vs Electric 30 Concrete Pump؟", ru: "Может ли “AC power supply frequencies” заполнить пустую клетку для Electric 20 vs Electric 30 Concrete Pump?" },
-      answer: { en: "No. Blank cells for Electric 20 vs Electric 30 Concrete Pump stay blank.", zh: "不能。电动20与电动30混凝土泵对比没写出来的格子继续空着。", pt: "Não. As casas em branco de Electric 20 vs Electric 30 Concrete Pump continuam em branco.", ar: "لا. الخانات الفارغة لـ Electric 20 vs Electric 30 Concrete Pump تبقى فارغة.", ru: "Нет. Пустые клетки для Electric 20 vs Electric 30 Concrete Pump остаются пустыми." },
-    }
+      question: L('Is the 900 kg machine the Electric 30?', '900 kg那台是电动30型吗？'),
+      answer: L(
+        'No. 900 kg is Electric 20. Electric 30 lists 1200 kg.',
+        '不是。900 kg是电动20型。电动30型是1200 kg。',
+      ),
+    },
   ],
 };

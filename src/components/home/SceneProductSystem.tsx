@@ -35,8 +35,8 @@ export function SceneProductSystem() {
       <h2 className="mt-3 heading-display max-w-3xl text-3xl sm:text-4xl lg:text-5xl">
         {tx(homeSceneLabels.products)}
       </h2>
-      <p className="mt-4 max-w-2xl text-base text-text-secondary sm:text-lg">
-        {t.categories.subtitle}
+      <p className="mt-4 max-w-2xl whitespace-pre-line text-base text-text-secondary sm:text-lg">
+        {lang === 'zh' ? homeCopy.productSectionBody.zh : t.categories.subtitle}
       </p>
 
       <div

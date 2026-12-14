@@ -63,7 +63,12 @@ export function SEO({
   );
   const indexable =
     !noindex && isIndexedLang(lang) && alternateLangs.includes(lang);
-  const canonical = absoluteUrl(localePath(path, canonicalLang ?? lang));
+  const requestedCanonical = canonicalLang ?? lang;
+  const canonicalLanguage =
+    isIndexedLang(lang) && isIndexedLang(requestedCanonical)
+      ? requestedCanonical
+      : defaultLang;
+  const canonical = absoluteUrl(localePath(path, canonicalLanguage));
   const ogImage = absoluteUrl(image);
   const langMeta = getLanguage(lang);
 

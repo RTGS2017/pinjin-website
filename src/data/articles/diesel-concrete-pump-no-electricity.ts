@@ -5,78 +5,109 @@ const L = (en: string, zh: string): LocalizedText => ({ en, zh });
 
 export const article: BlogPost = {
   slug: 'diesel-concrete-pump-no-electricity',
-  title: { en: "Diesel generator — Diesel generator set / Generator size / Power plants – electrical \"island\" mode / Supporting main utility grids", zh: "无电工地用柴油混凝土泵：Diesel generator（Diesel generator set / Generator size / Power plants – electrical \"island\" mode / Supporting main utility grids）", pt: "Diesel Concrete Pump for Sites Without Electricity: Diesel generator — Diesel generator set / Generator size / Power plants – electrical \"island\" mode / Supporting main utility grids", ar: "Diesel Concrete Pump for Sites Without Electricity: Diesel generator — Diesel generator set / Generator size / Power plants – electrical \"island\" mode / Supporting main utility grids", ru: "Diesel Concrete Pump for Sites Without Electricity: Diesel generator — Diesel generator set / Generator size / Power plants – electrical \"island\" mode / Supporting main utility grids" },
-  seoTitle: { en: "Diesel generator — Diesel generator set", zh: "Diesel generator：Diesel generator set", pt: "Diesel generator — Diesel generator set", ar: "Diesel generator — Diesel generator set", ru: "Diesel generator — Diesel generator set" },
-  description: { en: "Opening the source at “Diesel generator set” means reading that page, not a second catalogue for Diesel Concrete Pump for Sites Without Electricity. Printed cells already on this page: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", zh: "翻到来源页的「Diesel generator set」，读的是那一页，不是无电工地用柴油混凝土泵的第二份目录。本页已经印出的读数：2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h。", pt: "Abrir a origem em “Diesel generator set” é ler essa página, não um segundo catálogo de Diesel Concrete Pump for Sites Without Electricity. Valores já impressos nesta página: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ar: "فتح المصدر عند «Diesel generator set» يعني قراءة تلك الصفحة، لا كتالوجًا ثانيًا لـ Diesel Concrete Pump for Sites Without Electricity. قيم مطبوعة أصلًا في هذه الصفحة: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ru: "Открыть источник на “Diesel generator set” значит читать ту страницу, а не второй каталог Diesel Concrete Pump for Sites Without Electricity. Уже напечатанные значения на этой странице: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h." },
+  title: L(
+    'Diesel Concrete Pump for Sites Without Electricity',
+    '无电工地用柴油混凝土泵',
+  ),
+  seoTitle: L(
+    'Diesel Concrete Pump When the Site Has No Three-Phase Power',
+    '没有三相电时怎么选柴油混凝土泵',
+  ),
+  description: L(
+    'Without site power, start from the Xingtai diesel rows: the rural 17 kW pump, the tractor-driven 4100, or Diesel 30 at 56 kW. Do not substitute an electric motor row.',
+    '工地没有电源时，从邢台的柴油行里选：农村17 kW、拖拉机带动4100，或56 kW的柴油30型。不要用电动那一行代替。',
+  ),
   category: 'application-solutions',
-  date: '2026-08-27',
-  keywords: [
-    'diesel concrete pump',
-    'no electricity construction',
-    'rural diesel pump',
-    'diesel concrete pump no electricity',
-    'rural Hebei concrete pump',
-  ],
-  relatedProductSlugs: [
-    'diesel-30-concrete-pump',
-    'rural-diesel-concrete-pump',
-    'tractor-4100-concrete-pump',
-  ],
+  date: '2026-08-28',
+  dateModified: '2026-10-16',
+  keywords: ['diesel concrete pump', 'concrete pump without electricity', 'rural diesel concrete pump'],
+  primaryKeyword: 'diesel concrete pump no electricity',
+  relatedProductSlugs: ['rural-diesel-concrete-pump', 'tractor-4100-concrete-pump', 'diesel-30-concrete-pump'],
+  relatedArticleSlugs: ['tractor-4100-concrete-pump-rural', 'electric-15-concrete-pump-applications'],
   relatedPaths: [
-    {
-      href: '/products/diesel-concrete-pumps',
-      label: L('Diesel Concrete Pumps', '柴油混凝土泵'),
-    },
-    {
-      href: '/solutions/construction',
-      label: L('Construction Solutions', '建筑施工方案'),
-    },
-    {
-      href: '/contact',
-      label: L('Contact the Factory', '联系工厂'),
-    },
+    { href: '/products/diesel-concrete-pumps', label: L('Diesel concrete pumps', '柴油混凝土泵') },
+    { href: '/products/rural-diesel-concrete-pump', label: L('Rural diesel pump', '农村柴油泵') },
+    { href: '/contact', label: L('Send the no-grid note to Xingtai', '把无电说明发给邢台') },
   ],
+  indexLangs: ['en'],
+  answerBlock: {
+    what: L(
+      'A site without three-phase power has to use a diesel or tractor-driven row. The rural pump is 17 kW and 5–8 m³/h; Diesel 30 is 4105 / 56 kW and 15 m³/h.',
+      '没有三相电的工地要走柴油或拖拉机带动那一行。农村泵是17 kW、5–8 m³/h；柴油30型是4105 / 56 kW、15 m³/h。',
+    ),
+    who: L(
+      'Contractors whose site cannot feed an electric motor and who need a trailer pump, not a spraying machine.',
+      '工地供不上电机、需要拖式泵而不是喷涂机的承包商。',
+    ),
+    factors: [
+      L('Rural row: 17 kW diesel, 15 MPa, 800 kg', '农村行：17 kW柴油、15 MPa、800 kg'),
+      L('Diesel 30: 56 kW, 20 MPa, 2000 kg', '柴油30型：56 kW、20 MPa、2000 kg'),
+      L('Electric rows are a different power source', '电动行是另一种动力'),
+    ],
+    relatedModels: ['rural-diesel-concrete-pump', 'diesel-30-concrete-pump', 'tractor-4100-concrete-pump'],
+  },
   content: [
     {
-      heading: { en: "Diesel generator set", zh: "Diesel generator set", pt: "Diesel generator set", ar: "Diesel generator set", ru: "Diesel generator set" },
+      heading: L('Pick the power source before the output', '先定动力，再看输送量'),
       paragraphs: [
-        { en: "Opening the source at “Diesel generator set” means reading that page, not a second catalogue for Diesel Concrete Pump for Sites Without Electricity. Printed cells already on this page: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", zh: "翻到来源页的「Diesel generator set」，读的是那一页，不是无电工地用柴油混凝土泵的第二份目录。本页已经印出的读数：2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h。", pt: "Abrir a origem em “Diesel generator set” é ler essa página, não um segundo catálogo de Diesel Concrete Pump for Sites Without Electricity. Valores já impressos nesta página: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ar: "فتح المصدر عند «Diesel generator set» يعني قراءة تلك الصفحة، لا كتالوجًا ثانيًا لـ Diesel Concrete Pump for Sites Without Electricity. قيم مطبوعة أصلًا في هذه الصفحة: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ru: "Открыть источник на “Diesel generator set” значит читать ту страницу, а не второй каталог Diesel Concrete Pump for Sites Without Electricity. Уже напечатанные значения на этой странице: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h." },
-        { en: "Xingtai factory guide to diesel concrete pumps for rural Hebei and sites without three-phase power: rural 17 kW, tractor 4100, and Diesel 30 catalogue ladder.", zh: "邢台工厂说明河北农村及无三相电工地如何选柴油混凝土泵：农村17 kW、拖拉机4100与柴油30型目录阶梯。", pt: "As casas em branco nesta página continuam em branco. “Diesel generator set” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Diesel generator set» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Diesel generator set” их не заполняет." },
+        L(
+          'Electric 15 and Electric 20 need a motor supply. If the site has no stable grid, those rows are the wrong family even when the output number looks close. Hebei Pinjin Machinery lists separate diesel machines in Xingtai for that case.',
+          '电动15型和电动20型都要电机供电。工地没有稳定电网时，即使输送量数字接近，也不该停在电动那一家。河北品锦机械在邢台为这种情况单列了柴油机。',
+        ),
       ],
       image: {
-        src: "/images/articles/diesel-concrete-pump-no-electricity/Diesel_generator_on_an_oil_tanker.jpg",
-        alt: { en: "Figure from the source page about Diesel generator", zh: "来源页插图：Diesel generator", pt: "Figura da página de origem sobre Diesel generator", ar: "صورة من صفحة المصدر عن Diesel generator", ru: "Иллюстрация со страницы-источника: Diesel generator" },
-        caption: { en: "Image from the source page: https://en.wikipedia.org/wiki/Diesel_generator", zh: "图片来自来源页：https://en.wikipedia.org/wiki/Diesel_generator", pt: "Imagem da página de origem: https://en.wikipedia.org/wiki/Diesel_generator", ar: "صورة من صفحة المصدر: https://en.wikipedia.org/wiki/Diesel_generator", ru: "Изображение со страницы-источника: https://en.wikipedia.org/wiki/Diesel_generator" },
+        src: '/images/factory/pinjin-construction-machinery-factory-loading.webp',
+        alt: L(
+          'Construction machinery loading at the Hebei Pinjin Machinery factory in Xingtai',
+          '河北品锦机械邢台工厂的工程机械装车',
+        ),
+        caption: L(
+          'Factory loading in Xingtai. Confirm the diesel nameplate on the row you inquire, not from this loading photo.',
+          '邢台工厂装车。询价时以你点名的柴油铭牌为准，不以这张装车照片代替。',
+        ),
       },
     },
     {
-      heading: { en: "Generator size", zh: "Generator size", pt: "Generator size", ar: "Generator size", ru: "Generator size" },
+      heading: L('Three no-grid rows, three different jobs', '三条无电行，三种活'),
       paragraphs: [
-        { en: "“Generator size” is a chapter on the source page. It does not rename Diesel Concrete Pump for Sites Without Electricity. No added figure is taken from that chapter.", zh: "「Generator size」是来源页自己的章节，不会把无电工地用柴油混凝土泵改成另一条目录。这一节不另加数字。", pt: "“Generator size” é um capítulo da página de origem. Não muda o nome de Diesel Concrete Pump for Sites Without Electricity. Esse capítulo não acrescenta valor.", ar: "«Generator size» فصل في صفحة المصدر. لا يغيّر اسم Diesel Concrete Pump for Sites Without Electricity. هذا الفصل لا يضيف رقمًا.", ru: "“Generator size” — глава на странице-источнике. Она не переименовывает Diesel Concrete Pump for Sites Without Electricity. Эта глава не добавляет цифру." },
+        L(
+          'The rural diesel pump is the compact house row: 17 kW diesel, 5–8 m³/h, 15 MPa, 30–50 m horizontal / 10–30 m vertical, aggregate 1–3 cm, hopper 0.2 m³, and 800 kg.',
+          '农村柴油泵是紧凑的房屋行：17 kW柴油机、5–8 m³/h、15 MPa、水平30–50 m / 垂直10–30 m、骨料1–3 cm、料斗0.2 m³、800 kg。',
+        ),
+        L(
+          'The tractor-driven 4100 uses a tractor for power: 40 kW, 6–12 m³/h, 15 MPa, 40–100 m horizontal / 15–45 m vertical, hopper 0.25 m³, and 1300 kg. It is not the same machine as the 17 kW rural pump.',
+          '拖拉机带动4100由拖拉机提供动力：40 kW、6–12 m³/h、15 MPa、水平40–100 m / 垂直15–45 m、料斗0.25 m³、1300 kg。它和17 kW农村泵不是同一台。',
+        ),
+        L(
+          'Diesel 30 steps up for a larger pour without grid power: 4105 diesel at 56 kW, 15 m³/h, 20 MPa, 60 m horizontal / 180 m vertical, aggregate 3 cm and below, hopper 0.3 m³, and 2000 kg.',
+          '柴油30型用于没有电网、浇筑量更大的场合：4105柴油机56 kW、15 m³/h、20 MPa、水平60 m / 垂直180 m、骨料3 cm及以下、料斗0.3 m³、2000 kg。',
+        ),
       ],
     },
     {
-      heading: { en: "Power plants – electrical \"island\" mode", zh: "Power plants – electrical \"island\" mode", pt: "Power plants – electrical \"island\" mode", ar: "Power plants – electrical \"island\" mode", ru: "Power plants – electrical \"island\" mode" },
+      heading: L('What to write in the inquiry', '询价里要写什么'),
       paragraphs: [
-        { en: "Diesel Concrete Pump for Sites Without Electricity remains the row this document already had. “Power plants – electrical island mode” explains the source topic and adds no cell. No added figure is taken from that chapter.", zh: "无电工地用柴油混凝土泵还是本文原有的那一行。「Power plants – electrical island mode」讲的是来源页的题目，不另加单元格。这一节不另加数字。", pt: "Diesel Concrete Pump for Sites Without Electricity continua a ser a linha que este texto já tinha. “Power plants – electrical island mode” explica o tema da origem e não acrescenta casa. Esse capítulo não acrescenta valor.", ar: "Diesel Concrete Pump for Sites Without Electricity يبقى الصف الذي كان في هذا النص. «Power plants – electrical island mode» يشرح موضوع المصدر ولا يضيف خانة. هذا الفصل لا يضيف رقمًا.", ru: "Diesel Concrete Pump for Sites Without Electricity остаётся строкой, которая уже была в этом тексте. “Power plants – electrical island mode” объясняет тему источника и не добавляет клетку. Эта глава не добавляет цифру." },
+        L(
+          'Write “no grid”, the largest stone, and the horizontal and vertical pipe you measured. Ask for one named row. A diesel spraying machine is a separate product and does not inherit these pump distances.',
+          '写上「无电网」、最大石子，以及你量到的水平管和垂直管。只问一个点名的型号。柴油喷涂机是另一类产品，不继承这些泵的距离。',
+        ),
       ],
     },
-    {
-      heading: { en: "Supporting main utility grids", zh: "Supporting main utility grids", pt: "Supporting main utility grids", ar: "Supporting main utility grids", ru: "Supporting main utility grids" },
-      paragraphs: [
-        { en: "Keep “Supporting main utility grids” and Diesel Concrete Pump for Sites Without Electricity apart. The source does not fill a blank cell. Printed cells already on this page: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", zh: "把「Supporting main utility grids」和无电工地用柴油混凝土泵分开。来源页不填空白格。本页已经印出的读数：2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h。", pt: "Separe “Supporting main utility grids” e Diesel Concrete Pump for Sites Without Electricity. A origem não preenche uma casa em branco. Valores já impressos nesta página: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ar: "افصل «Supporting main utility grids» عن Diesel Concrete Pump for Sites Without Electricity. المصدر لا يملأ خانة فارغة. قيم مطبوعة أصلًا في هذه الصفحة: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ru: "Держите “Supporting main utility grids” и Diesel Concrete Pump for Sites Without Electricity отдельно. Источник не заполняет пустую клетку. Уже напечатанные значения на этой странице: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h." },
-        { en: "Blank cells on this page stay blank. “Supporting main utility grids” does not fill them.", zh: "本页没写出来的格子继续空着。「Supporting main utility grids」不去填它们。", pt: "As casas em branco nesta página continuam em branco. “Supporting main utility grids” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Supporting main utility grids» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Supporting main utility grids” их не заполняет." },
-      ],
-    }
   ],
   faqs: [
     {
-      question: { en: "Does “Diesel generator set” add a cell to Diesel Concrete Pump for Sites Without Electricity?", zh: "「Diesel generator set」会给无电工地用柴油混凝土泵增加单元格吗？", pt: "“Diesel generator set” acrescenta uma casa a Diesel Concrete Pump for Sites Without Electricity?", ar: "هل يضيف «Diesel generator set» خانة إلى Diesel Concrete Pump for Sites Without Electricity؟", ru: "Добавляет ли “Diesel generator set” клетку к Diesel Concrete Pump for Sites Without Electricity?" },
-      answer: { en: "No. Xingtai factory guide to diesel concrete pumps for rural Hebei and sites without three-phase power: rural 17 kW, tractor 4100, and Diesel 30 catalogue ladder.", zh: "不会。邢台工厂说明河北农村及无三相电工地如何选柴油混凝土泵：农村17 kW、拖拉机4100与柴油30型目录阶梯。", pt: "Não. Valores já impressos nesta página: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ar: "لا. قيم مطبوعة أصلًا في هذه الصفحة: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h.", ru: "Нет. Уже напечатанные значения на этой странице: 2200 × 1100 × 1250 mm, 2900 × 1000 × 1350 mm, 4000 × 1500 × 1800 mm, 5–8 m³/h, 30–50 m, 10–30 m, 1–3 cm, 6–12 m³/h." },
+      question: L('Can an Electric 15 run a site that has no power?', '没有电的工地能用电动15型吗？'),
+      answer: L(
+        'No. The Electric 15 row is a 15 kW motor pump. Use a diesel or tractor-driven row when the site cannot supply that motor.',
+        '不能。电动15型是15 kW电机泵。工地供不上这台电机时，用柴油或拖拉机带动那一行。',
+      ),
     },
     {
-      question: { en: "Can “Generator size” fill a blank cell for Diesel Concrete Pump for Sites Without Electricity?", zh: "「Generator size」能补上无电工地用柴油混凝土泵的空白格吗？", pt: "“Generator size” pode preencher uma casa em branco de Diesel Concrete Pump for Sites Without Electricity?", ar: "هل يستطيع «Generator size» ملء خانة فارغة لـ Diesel Concrete Pump for Sites Without Electricity؟", ru: "Может ли “Generator size” заполнить пустую клетку для Diesel Concrete Pump for Sites Without Electricity?" },
-      answer: { en: "No. Blank cells for Diesel Concrete Pump for Sites Without Electricity stay blank.", zh: "不能。无电工地用柴油混凝土泵没写出来的格子继续空着。", pt: "Não. As casas em branco de Diesel Concrete Pump for Sites Without Electricity continuam em branco.", ar: "لا. الخانات الفارغة لـ Diesel Concrete Pump for Sites Without Electricity تبقى فارغة.", ru: "Нет. Пустые клетки для Diesel Concrete Pump for Sites Without Electricity остаются пустыми." },
-    }
+      question: L('Is the rural 17 kW pump the same as Diesel 30?', '农村17 kW泵和柴油30型是同一台吗？'),
+      answer: L(
+        'No. The rural pump is 5–8 m³/h and 800 kg. Diesel 30 is 15 m³/h, 56 kW, and 2000 kg.',
+        '不是。农村泵是5–8 m³/h、800 kg。柴油30型是15 m³/h、56 kW、2000 kg。',
+      ),
+    },
   ],
 };

@@ -5,72 +5,96 @@ const L = (en: string, zh: string): LocalizedText => ({ en, zh });
 
 export const article: BlogPost = {
   slug: 'tractor-4100-concrete-pump-rural',
-  title: { en: "Power take-off — History / Safety / Technical standardization / Use on commercial vehicles", zh: "拖拉机带动4100混凝土泵：Power take-off（History / Safety / Technical standardization / Use on commercial vehicles）", pt: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses: Power take-off — History / Safety / Technical standardization / Use on commercial vehicles", ar: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses: Power take-off — History / Safety / Technical standardization / Use on commercial vehicles", ru: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses: Power take-off — History / Safety / Technical standardization / Use on commercial vehicles" },
-  seoTitle: { en: "Power take-off — History", zh: "Power take-off：History", pt: "Power take-off — History", ar: "Power take-off — History", ru: "Power take-off — History" },
-  description: { en: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses remains the row this document already had. “History” explains the source topic and adds no cell. Printed cells already on this page: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", zh: "拖拉机带动4100混凝土泵还是本文原有的那一行。「History」讲的是来源页的题目，不另加单元格。本页已经印出的读数：2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW。", pt: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses continua a ser a linha que este texto já tinha. “History” explica o tema da origem e não acrescenta casa. Valores já impressos nesta página: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ar: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses يبقى الصف الذي كان في هذا النص. «History» يشرح موضوع المصدر ولا يضيف خانة. قيم مطبوعة أصلًا في هذه الصفحة: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ru: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses остаётся строкой, которая уже была в этом тексте. “History” объясняет тему источника и не добавляет клетку. Уже напечатанные значения на этой странице: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW." },
-  category: 'product-guide',
-  date: '2026-09-01',
-  keywords: ['tractor concrete pump', 'rural construction pump', '4100 concrete pump'],
-  relatedProductSlugs: [
-    'tractor-4100-concrete-pump',
-    'rural-diesel-concrete-pump',
-    'diesel-30-concrete-pump',
-  ],
+  title: L(
+    'Tractor Concrete Pump 4100 for Rural Roads and Village Houses',
+    '拖拉机带动4100混凝土泵：乡村道路和村宅',
+  ),
+  seoTitle: L(
+    'Tractor-Driven 4100 for a Village House Without a Grid',
+    '没有电网的村宅用拖拉机带动4100',
+  ),
+  description: L(
+    'The Xingtai tractor-driven 4100 is 40 kW, 6–12 m³/h, 15 MPa, 40–100 m horizontal and 15–45 m vertical. It needs a tractor. The 17 kW rural diesel pump is a different row.',
+    '邢台的拖拉机带动4100是40 kW、6–12 m³/h、15 MPa、水平40–100 m、垂直15–45 m。它要配拖拉机。17 kW农村柴油泵是另一行。',
+  ),
+  category: 'application-solutions',
+  date: '2026-09-10',
+  dateModified: '2026-10-16',
+  keywords: ['tractor concrete pump', '4100 concrete pump', 'rural house concrete pump'],
+  primaryKeyword: 'tractor 4100 concrete pump',
+  relatedProductSlugs: ['tractor-4100-concrete-pump', 'rural-diesel-concrete-pump', 'diesel-30-concrete-pump'],
+  relatedArticleSlugs: ['diesel-concrete-pump-no-electricity', 'electric-15-concrete-pump-applications'],
   relatedPaths: [
-    {
-      href: '/products/diesel-concrete-pumps',
-      label: L('Diesel concrete pump manufacturer China', '中国柴油混凝土泵厂家'),
-    },
-    {
-      href: '/solutions/construction',
-      label: L('Construction concrete pump solutions', '建筑施工混凝土泵方案'),
-    },
-    {
-      href: '/contact',
-      label: L('Contact Pinjin Xingtai factory', '联系品锦邢台工厂'),
-    },
+    { href: '/products/tractor-4100-concrete-pump', label: L('Tractor 4100 product page', '拖拉机4100产品页') },
+    { href: '/products/rural-diesel-concrete-pump', label: L('Rural diesel pump', '农村柴油泵') },
+    { href: '/contact', label: L('Say whether a tractor is on site', '说明现场有没有拖拉机') },
   ],
+  indexLangs: ['en'],
+  answerBlock: {
+    what: L(
+      'The tractor-driven 4100 is a rural trailer pump powered by the tractor: 40 kW, 6–12 m³/h, 15 MPa, hopper 0.25 m³, and 1300 kg.',
+      '拖拉机带动4100是由拖拉机提供动力的农村拖泵：40 kW、6–12 m³/h、15 MPa、料斗0.25 m³、1300 kg。',
+    ),
+    who: L(
+      'Village-house builders who have a tractor and a pour inside 40–100 m horizontal and 15–45 m vertical.',
+      '有拖拉机、浇筑范围在水平40–100 m、垂直15–45 m以内的村宅施工方。',
+    ),
+    factors: [
+      L('Slump on this row is 180–220 mm', '这一行坍落度是180–220 mm'),
+      L('Aggregate is 1–3 cm', '骨料是1–3 cm'),
+      L('It is not the 17 kW self-powered rural diesel', '它不是17 kW自带柴油机的农村泵'),
+    ],
+    relatedModels: ['tractor-4100-concrete-pump', 'rural-diesel-concrete-pump'],
+  },
   content: [
     {
-      heading: { en: "History", zh: "History", pt: "History", ar: "History", ru: "History" },
+      heading: L('The tractor is the power source', '动力来自拖拉机'),
       paragraphs: [
-        { en: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses remains the row this document already had. “History” explains the source topic and adds no cell. Printed cells already on this page: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", zh: "拖拉机带动4100混凝土泵还是本文原有的那一行。「History」讲的是来源页的题目，不另加单元格。本页已经印出的读数：2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW。", pt: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses continua a ser a linha que este texto já tinha. “History” explica o tema da origem e não acrescenta casa. Valores já impressos nesta página: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ar: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses يبقى الصف الذي كان في هذا النص. «History» يشرح موضوع المصدر ولا يضيف خانة. قيم مطبوعة أصلًا في هذه الصفحة: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ru: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses остаётся строкой, которая уже была в этом тексте. “History” объясняет тему источника и не добавляет клетку. Уже напечатанные значения на этой странице: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW." },
-        { en: "Tractor Concrete Pump 4100 for Rural Roads and Village Houses", zh: "我们的工程师说明拖拉机带动4100农村施工泵适合哪些村路与自建房工况，并对照17 kW农村柴油紧凑泵与柴油30拖泵的目录参数。", pt: "As casas em branco nesta página continuam em branco. “History” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «History» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “History” их не заполняет." },
+        L(
+          'Hebei Pinjin Machinery lists the tractor-driven 4100 for rural houses in Xingtai. The row is 40 kW, 6–12 m³/h, 15 MPa, conveying distance 40–100 m horizontal / 15–45 m vertical, aggregate 1–3 cm, hopper 0.25 m³, slump 180–220 mm, size 2900 × 1000 × 1350 mm, and 1300 kg.',
+          '河北品锦机械在邢台把拖拉机带动4100列给农村房屋。这一行是40 kW、6–12 m³/h、15 MPa、输送距离水平40–100 m / 垂直15–45 m、骨料1–3 cm、料斗0.25 m³、坍落度180–220 mm、外形2900 × 1000 × 1350 mm、1300 kg。',
+        ),
+        L(
+          'The pump does not carry its own 17 kW diesel engine. The inquiry should say that a tractor will drive it.',
+          '这台泵不自带17 kW柴油机。询价里应写明由拖拉机带动。',
+        ),
       ],
       image: {
-        src: "/images/articles/tractor-4100-concrete-pump-rural/Unimog-1980-05.jpg",
-        alt: { en: "Figure from the source page about Power take-off", zh: "来源页插图：Power take-off", pt: "Figura da página de origem sobre Power take-off", ar: "صورة من صفحة المصدر عن Power take-off", ru: "Иллюстрация со страницы-источника: Power take-off" },
-        caption: { en: "Image from the source page: https://en.wikipedia.org/wiki/Power_take-off", zh: "图片来自来源页：https://en.wikipedia.org/wiki/Power_take-off", pt: "Imagem da página de origem: https://en.wikipedia.org/wiki/Power_take-off", ar: "صورة من صفحة المصدر: https://en.wikipedia.org/wiki/Power_take-off", ru: "Изображение со страницы-источника: https://en.wikipedia.org/wiki/Power_take-off" },
+        src: '/images/factory/pinjin-construction-machinery-factory-loading.webp',
+        alt: L(
+          'Rural machinery prepared for loading at the Pinjin factory in Xingtai',
+          '品锦邢台工厂准备装车的农村机械',
+        ),
       },
     },
     {
-      heading: { en: "Safety", zh: "Safety", pt: "Safety", ar: "Safety", ru: "Safety" },
+      heading: L('The self-powered rural diesel is the neighbour, not the twin', '自带动力的农村柴油泵是邻居，不是双胞胎'),
       paragraphs: [
-        { en: "Keep “Safety” and Tractor Concrete Pump 4100 for Rural Roads and Village Houses apart. The source does not fill a blank cell. No added figure is taken from that chapter.", zh: "把「Safety」和拖拉机带动4100混凝土泵分开。来源页不填空白格。这一节不另加数字。", pt: "Separe “Safety” e Tractor Concrete Pump 4100 for Rural Roads and Village Houses. A origem não preenche uma casa em branco. Esse capítulo não acrescenta valor.", ar: "افصل «Safety» عن Tractor Concrete Pump 4100 for Rural Roads and Village Houses. المصدر لا يملأ خانة فارغة. هذا الفصل لا يضيف رقمًا.", ru: "Держите “Safety” и Tractor Concrete Pump 4100 for Rural Roads and Village Houses отдельно. Источник не заполняет пустую клетку. Эта глава не добавляет цифру." },
+        L(
+          'The rural diesel concrete pump is 17 kW, 5–8 m³/h, 15 MPa, 30–50 m horizontal / 10–30 m vertical, hopper 0.2 m³, and 800 kg. It is lighter and shorter than the 4100. Choose it when there is no tractor and the pour fits the shorter cells.',
+          '农村柴油混凝土泵是17 kW、5–8 m³/h、15 MPa、水平30–50 m / 垂直10–30 m、料斗0.2 m³、800 kg。它比4100更轻、距离更短。没有拖拉机、浇筑又落在更短的格子里时，选它。',
+        ),
+        L(
+          'If the vertical rise is above 45 m, neither rural row covers it. Open a larger diesel row, such as Diesel 30 at 180 m vertical, and check the stone and the road that must carry 2000 kg.',
+          '垂直高度超过45 m时，两条农村行都盖不住。去看更大的柴油行，例如柴油30型的垂直180 m，并核对石子和能不能走2000 kg的路。',
+        ),
       ],
     },
-    {
-      heading: { en: "Technical standardization", zh: "Technical standardization", pt: "Technical standardization", ar: "Technical standardization", ru: "Technical standardization" },
-      paragraphs: [
-        { en: "The source chapter “Technical standardization” stays on that page. Tractor Concrete Pump 4100 for Rural Roads and Village Houses keeps the row already written here. No added figure is taken from that chapter.", zh: "来源章节「Technical standardization」留在来源页。拖拉机带动4100混凝土泵仍是这里已经写过的那一行。这一节不另加数字。", pt: "O capítulo “Technical standardization” fica na página de origem. Tractor Concrete Pump 4100 for Rural Roads and Village Houses continua a ser a linha já escrita aqui. Esse capítulo não acrescenta valor.", ar: "يبقى الفصل «Technical standardization» في صفحة المصدر. Tractor Concrete Pump 4100 for Rural Roads and Village Houses هو الصف المكتوب هنا من قبل. هذا الفصل لا يضيف رقمًا.", ru: "Глава “Technical standardization” остаётся на странице-источнике. Tractor Concrete Pump 4100 for Rural Roads and Village Houses — это уже записанная здесь строка. Эта глава не добавляет цифру." },
-      ],
-    },
-    {
-      heading: { en: "Use on commercial vehicles", zh: "Use on commercial vehicles", pt: "Use on commercial vehicles", ar: "Use on commercial vehicles", ru: "Use on commercial vehicles" },
-      paragraphs: [
-        { en: "“Use on commercial vehicles” is not a substitute specification. Tractor Concrete Pump 4100 for Rural Roads and Village Houses stays the printed row. Printed cells already on this page: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", zh: "「Use on commercial vehicles」不能代替规格。拖拉机带动4100混凝土泵维持已印的那一行。本页已经印出的读数：2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW。", pt: "“Use on commercial vehicles” não substitui uma especificação. Tractor Concrete Pump 4100 for Rural Roads and Village Houses mantém a linha impressa. Valores já impressos nesta página: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ar: "«Use on commercial vehicles» لا يحل محل مواصفة. يبقى Tractor Concrete Pump 4100 for Rural Roads and Village Houses على الصف المطبوع. قيم مطبوعة أصلًا في هذه الصفحة: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ru: "“Use on commercial vehicles” не заменяет характеристику. Tractor Concrete Pump 4100 for Rural Roads and Village Houses остаётся напечатанной строкой. Уже напечатанные значения на этой странице: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW." },
-        { en: "Blank cells on this page stay blank. “Use on commercial vehicles” does not fill them.", zh: "本页没写出来的格子继续空着。「Use on commercial vehicles」不去填它们。", pt: "As casas em branco nesta página continuam em branco. “Use on commercial vehicles” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Use on commercial vehicles» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Use on commercial vehicles” их не заполняет." },
-      ],
-    }
   ],
   faqs: [
     {
-      question: { en: "Does “History” add a cell to Tractor Concrete Pump 4100 for Rural Roads and Village Houses?", zh: "「History」会给拖拉机带动4100混凝土泵增加单元格吗？", pt: "“History” acrescenta uma casa a Tractor Concrete Pump 4100 for Rural Roads and Village Houses?", ar: "هل يضيف «History» خانة إلى Tractor Concrete Pump 4100 for Rural Roads and Village Houses؟", ru: "Добавляет ли “History” клетку к Tractor Concrete Pump 4100 for Rural Roads and Village Houses?" },
-      answer: { en: "No. Tractor Concrete Pump 4100 for Rural Roads and Village Houses", zh: "不会。我们的工程师说明拖拉机带动4100农村施工泵适合哪些村路与自建房工况，并对照17 kW农村柴油紧凑泵与柴油30拖泵的目录参数。", pt: "Não. Valores já impressos nesta página: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ar: "لا. قيم مطبوعة أصلًا في هذه الصفحة: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW.", ru: "Нет. Уже напечатанные значения на этой странице: 2900 × 1000 × 1350 mm, 6–12 m³/h, 40–100 m, 15–45 m, 1–3 cm, 180–220 mm, 17 kW, 40 kW." },
+      question: L('Does the 4100 include a diesel engine?', '4100自带柴油机吗？'),
+      answer: L(
+        'The published row is tractor-driven at 40 kW. The separate rural diesel pump is the 17 kW machine.',
+        '公布的这一行是拖拉机带动、40 kW。单独的农村柴油泵才是17 kW那台。',
+      ),
     },
     {
-      question: { en: "Can “Safety” fill a blank cell for Tractor Concrete Pump 4100 for Rural Roads and Village Houses?", zh: "「Safety」能补上拖拉机带动4100混凝土泵的空白格吗？", pt: "“Safety” pode preencher uma casa em branco de Tractor Concrete Pump 4100 for Rural Roads and Village Houses?", ar: "هل يستطيع «Safety» ملء خانة فارغة لـ Tractor Concrete Pump 4100 for Rural Roads and Village Houses؟", ru: "Может ли “Safety” заполнить пустую клетку для Tractor Concrete Pump 4100 for Rural Roads and Village Houses?" },
-      answer: { en: "No. Blank cells for Tractor Concrete Pump 4100 for Rural Roads and Village Houses stay blank.", zh: "不能。拖拉机带动4100混凝土泵没写出来的格子继续空着。", pt: "Não. As casas em branco de Tractor Concrete Pump 4100 for Rural Roads and Village Houses continuam em branco.", ar: "لا. الخانات الفارغة لـ Tractor Concrete Pump 4100 for Rural Roads and Village Houses تبقى فارغة.", ru: "Нет. Пустые клетки для Tractor Concrete Pump 4100 for Rural Roads and Village Houses остаются пустыми." },
-    }
+      question: L('What slump does the 4100 row allow?', '4100这一行允许的坍落度是多少？'),
+      answer: L(
+        'The catalogue cell is 180–220 mm. Mixes outside that cell need a different row or a factory check.',
+        '目录格子是180–220 mm。落在这个格子外面的拌合料要换一行，或让工厂核对。',
+      ),
+    },
   ],
 };

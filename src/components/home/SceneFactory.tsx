@@ -8,7 +8,7 @@ import { useHoverAutoplay } from '@/hooks/useHoverAutoplay';
 import { SceneFrame } from './homeScroll';
 
 export function SceneFactory() {
-  const { t, tx } = useI18n();
+  const { lang, t, tx } = useI18n();
   const steps = factoryNarrativeCopy
     .map((step) => {
       const slide = getFactorySlide(step.slideId) ?? factorySlides[0];
@@ -25,8 +25,10 @@ export function SceneFactory() {
       <h2 className="mt-3 heading-display max-w-3xl text-3xl sm:text-4xl lg:text-5xl">
         {t.factoryCapability.title}
       </h2>
-      <p className="mt-4 max-w-2xl text-base text-text-secondary sm:text-lg">
-        {tx(homeCopy.factoryLead)} {t.factoryCapability.body}
+      <p className="mt-4 max-w-2xl whitespace-pre-line text-base text-text-secondary sm:text-lg">
+        {lang === 'zh'
+          ? homeCopy.factorySectionBody.zh
+          : `${tx(homeCopy.factoryLead)} ${t.factoryCapability.body}`}
       </p>
 
       <div
@@ -83,7 +85,7 @@ export function SceneFactory() {
 
       <p className="mt-8">
         <LocaleLink to="/factory" className="text-sm font-semibold text-dark hover:text-primary">
-          {t.factoryCapability.view} →
+          {lang === 'zh' ? homeCopy.factorySectionLink.zh : t.factoryCapability.view} →
         </LocaleLink>
       </p>
     </SceneFrame>

@@ -273,8 +273,8 @@ export const categoryMeta: Record<
     routeSlug: 'spraying-machines',
     label: { en: 'Spraying Machines', zh: '喷涂机', ru: 'Штукатурные машины' },
     description: {
-      en: 'Hydraulic and diesel concrete spraying machines, Type 311/511 mortar sprayers, the German type dual-motor row and the M9 automatic plaster sprayer, with published output, hose size and particle size. Quote only.',
-      zh: '液压/柴油混凝土喷涂机、311/511 砂浆喷涂机、德式双电机行与 M9 全自动石膏喷涂机，目录公布产量、管径与粒径。询价报价。',
+      en: 'Hydraulic and diesel concrete spraying machines, Type 311/511 mortar sprayers, the German type dual-motor row, the M9 automatic plaster sprayer and the M10 concrete spraying machine, with published output and particle size. Quote only.',
+      zh: '液压/柴油混凝土喷涂机、311/511 砂浆喷涂机、德式双电机行、M9 全自动石膏喷涂机与 M10 混凝土喷涂机，目录公布产量与粒径。询价报价。',
       ru: 'Гидравлические и дизельные машины для набрызга бетона и автоматическая штукатурная машина M9 с опубликованными производительностью, шлангом и фракцией. Только запрос цены.',
     },
   },
@@ -527,6 +527,97 @@ export const products: Product[] = [
       L('Contractors matching published output, pressure and conveying distance to the site.', '需要按已公布输送量、压力与输送距离对照工况的承包商。'),
       L('Construction sites in China and export projects whose pipeline length and aggregate size stay within the listed table.', '管路长度与骨料粒径落在目录表范围内的国内与出口工地。'),
       L('Factory-direct Xingtai manufacturer with published catalogue tables for output, pressure, hopper and conveying distance.', '邢台工厂直供，目录公开输送量、压力、料斗与输送距离。'),
+    ),
+  },
+  {
+    id: 'd20',
+    name: L('20 Diesel Concrete Pump', '20型柴油混凝土泵'),
+    slug: 'diesel-20-concrete-pump',
+    category: 'diesel-concrete-pump',
+    ...imgPaths('diesel-20-concrete-pump'),
+    shortDescription: L(
+      '20-type diesel trailer concrete pump from the Xingtai factory sheet — 4102 diesel 37 kW, 8–15 m³/h, 16 MPa, horizontal 60–80 m / vertical 20–60 m, aggregate 0.5–2.5 cm, 1500 kg.',
+      '邢台工厂参数页上的 20 型柴油拖式混凝土泵：4102 柴油机 37 kW、输送量 8–15 m³/h、压力 16 MPa、水平 60–80 m / 垂直 20–60 m、骨料 0.5–2.5 cm、整机 1500 kg。',
+    ),
+    productIntroduction: L(
+      '20 Diesel Concrete Pump is a diesel trailer concrete pump manufactured by Hebei Pinjin Machinery in Xingtai, Hebei, China. Printed parameters: 4102 diesel engine 37 kW, theoretical output 8–15 m³/h, maximum pressure 16 MPa, S valve, horizontal pumping distance 60–80 m, vertical pumping distance 20–60 m, aggregate 0.5–2.5 cm, delivery pipe 80–100 mm, discharge outlet 100 mm, material cylinder diameter/stroke 120–650 mm, loading height 1.4 m, air-cooled hydraulic oil, 3000 × 1300 × 1700 mm, 1500 kg.',
+      '20型柴油混凝土泵由河北品锦机械在中国河北邢台制造，属于柴油拖式混凝土泵。印刷参数：4102 柴油机 37 kW、理论输送量 8–15 m³/h、最大压力 16 MPa、S 阀、水平输送距离 60–80 m、垂直输送距离 20–60 m、骨料 0.5–2.5 cm、输送管径 80–100 mm、出料口 100 mm、料缸直径/行程 120–650 mm、上料高度 1.4 m、液压油风冷、外形 3000 × 1300 × 1700 mm、整机 1500 kg。',
+    ),
+    applicationScenarios: [
+      L('Diesel sites whose pour stays inside 8–15 m³/h and 16 MPa', '产量落在 8–15 m³/h、压力 16 MPa 内的柴油工地'),
+      L('Pipeline runs inside the printed horizontal 60–80 m and vertical 20–60 m', '管路落在已印水平 60–80 m、垂直 20–60 m 内'),
+      L('Aggregate inside the printed 0.5–2.5 cm window', '骨料落在已印 0.5–2.5 cm 范围内'),
+    ],
+    keyFeatures: [
+      L('4102 diesel engine, 37 kW', '4102 柴油机，37 kW'),
+      L('Output 8–15 m³/h, pressure 16 MPa', '输送量 8–15 m³/h，压力 16 MPa'),
+      L('Horizontal 60–80 m / vertical 20–60 m', '水平 60–80 m / 垂直 20–60 m'),
+    ],
+    specifications: [
+      spec('Model', '型号', '20 Diesel'),
+      spec('Diesel Engine (Power)', '柴油机功率', '4102 / 37 kW'),
+      spec('Theoretical Output', '理论输送量', '8–15 m³/h'),
+      spec('Max. Outlet Pressure', '最大出口压力', '16 MPa'),
+      spec('Pumping Distance (H / V)', '输送距离（水平/垂直）', '60–80 m / 20–60 m'),
+      spec('Max. Aggregate Size', '最大骨料粒径', '0.5–2.5 cm'),
+      spec('Delivery Pipe Diameter', '输送管径', '80–100 mm'),
+      specLoc('Working Type', '工作形式', 'S Valve', 'S阀'),
+      spec('Loading Height', '上料高度', '1.4 m'),
+      specLoc('Hydraulic Oil Cooling', '液压油冷却', 'Air-cooled', '风冷'),
+      spec('Discharge Outlet Diameter', '出料口直径', '100 mm'),
+      spec('Material Cylinder Diameter / Stroke', '料缸直径/行程', '120–650 mm'),
+      spec('Dimensions (L×W×H)', '外形尺寸', '3000 × 1300 × 1700 mm'),
+      spec('Overall Weight', '整机重量', '1500 kg'),
+    ],
+    seo: buildSeo(
+      '20 Diesel Concrete Pump',
+      '20型柴油混凝土泵',
+      '20 diesel concrete pump manufacturer China',
+      [
+        '20 type diesel concrete pump China factory',
+        '4102 diesel concrete pump 37 kW Xingtai',
+        'small diesel trailer concrete pump manufacturer',
+      ],
+      [
+        'buy 20 diesel concrete pump from Hebei Pinjin Machinery Xingtai',
+        '8-15 m3/h diesel concrete pump 16 MPa China factory',
+      ],
+      'Hebei Pinjin Machinery manufactures the 20 Diesel Concrete Pump in Xingtai, Hebei, China. Printed data: 4102 diesel 37 kW, 8–15 m³/h, 16 MPa, horizontal 60–80 m / vertical 20–60 m, aggregate 0.5–2.5 cm, 1500 kg. Not Diesel 30.',
+      '河北品锦机械在中国河北邢台生产 20 型柴油混凝土泵。印刷数据：4102 柴油机 37 kW、8–15 m³/h、16 MPa、水平 60–80 m / 垂直 20–60 m、骨料 0.5–2.5 cm、整机 1500 kg。不是柴油30。',
+    ),
+    geo: buildGeo(
+      'Diesel Concrete Pump',
+      '柴油混凝土泵',
+      L(
+        'A 20-type diesel trailer concrete pump listed on the Hebei Pinjin Machinery sheet and manufactured in Xingtai, China.',
+        '河北品锦机械参数页上的 20 型柴油拖式混凝土泵，在中国邢台制造。',
+      ),
+      L(
+        'Contractors matching 8–15 m³/h, 16 MPa and vertical 20–60 m to a diesel site.',
+        '需要按 8–15 m³/h、16 MPa 与垂直 20–60 m 对照柴油工地的承包商。',
+      ),
+      L(
+        'Sites whose pipeline stays inside horizontal 60–80 m and vertical 20–60 m, with aggregate 0.5–2.5 cm.',
+        '管路落在水平 60–80 m、垂直 20–60 m 内，骨料为 0.5–2.5 cm 的工地。',
+      ),
+      L(
+        'Factory-direct Xingtai manufacturer with a printed 4102 / 37 kW diesel table.',
+        '邢台工厂直供，印刷表公开 4102 / 37 kW 柴油参数。',
+      ),
+    ),
+    directAnswer: L(
+      'The Xingtai 20 Diesel Concrete Pump lists a 4102 diesel engine at 37 kW, theoretical output 8–15 m³/h, maximum pressure 16 MPa, S valve, horizontal 60–80 m, vertical 20–60 m, aggregate 0.5–2.5 cm, delivery pipe 80–100 mm and weight 1500 kg. It is not Diesel 30 (4105 / 56 kW, 15 m³/h, 20 MPa, horizontal 60 m / vertical 180 m), not the rural 17 kW diesel pump and not a spraying machine.',
+      '邢台 20 型柴油混凝土泵印刷为 4102 柴油机 37 kW、理论输送量 8–15 m³/h、最大压力 16 MPa、S 阀、水平 60–80 m、垂直 20–60 m、骨料 0.5–2.5 cm、输送管径 80–100 mm、整机 1500 kg。它不是柴油30（4105 / 56 kW、15 m³/h、20 MPa、水平 60 m / 垂直 180 m），不是 17 kW 农村柴油泵，也不是喷涂机。',
+    ),
+    notSuitable: [
+      L('Not a spraying machine, mixing plant or truck-mounted boom pump.', '不是喷涂机、搅拌站或车载臂架泵。'),
+      L('Not Diesel 30 (4105 / 56 kW, 15 m³/h, 20 MPa, horizontal 60 m / vertical 180 m).', '不是柴油30（4105 / 56 kW、15 m³/h、20 MPa、水平 60 m / 垂直 180 m）。'),
+      L('Not the rural diesel concrete pump (17 kW, 5–8 m³/h).', '不是农村柴油混凝土泵（17 kW、5–8 m³/h）。'),
+      L('Not for aggregate above the printed 0.5–2.5 cm, or for vertical runs above 60 m.', '骨料超过已印 0.5–2.5 cm，或垂直距离超过 60 m 时不适用。'),
+    ],
+    howToSelect: L(
+      'Use this row when the site needs the 4102 / 37 kW diesel, output 8–15 m³/h, pressure 16 MPa, horizontal 60–80 m and vertical 20–60 m. If the printed need is 15 m³/h, 20 MPa and vertical 180 m, open Diesel 30. Compact rural houses at 5–8 m³/h → the rural diesel pump. Then inquire with mix, aggregate, pipe length and destination.',
+      '现场需要 4102 / 37 kW 柴油、输送量 8–15 m³/h、压力 16 MPa、水平 60–80 m、垂直 20–60 m 时用本机。若印刷需求是 15 m³/h、20 MPa、垂直 180 m，请打开柴油30。农村自建房 5–8 m³/h → 农村柴油泵。然后再把配合比、骨料、管长与目的地发给工厂询盘。',
     ),
   },
   {

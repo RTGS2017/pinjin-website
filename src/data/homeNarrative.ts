@@ -18,7 +18,7 @@ export type HomeSceneKey = (typeof HOME_SCENES)[number]['key'];
 export const homeSceneLabels: Record<HomeSceneKey, LocalizedText> = {
   hero: L('Hero', '首页'),
   applications: L('Applications', '应用场景'),
-  products: L('Products', '产品'),
+  products: L('Products', '产品系列'),
   factory: L('Manufacturing Capability', '制造能力'),
   selection: L('Product Selection Guide', '产品选型指南'),
   knowledge: L('Buyer Questions', '采购常见问题'),
@@ -89,7 +89,7 @@ export const homeCopy = {
   modelRange: L('Catalogue models', '目录型号'),
   explore: L('Explore', '查看分类'),
   nextQuestion: L('Next question', '下一问'),
-  fullGuide: L('Open the full Product Selection Guide', '打开完整选型指南'),
+  fullGuide: L('Open the full Product Selection Guide', '开始快速选型'),
   buyerQuestions: L('Buyer questions', '采购常见问题'),
   moreFaq: L('Read all FAQs', '查看全部问答'),
   moreKnowledge: L('More technical notes', '更多技术文章'),
@@ -107,6 +107,19 @@ export const homeCopy = {
     'Workshop production, assembly, inspection and packing at the Xingtai factory in Renze Industrial Park.',
     '邢台任泽工业园区工厂：车间生产、装配、检测与包装。',
   ),
+  productSectionBody: L(
+    'Electric concrete pumps, diesel concrete pumps, mixer pumps, spraying machines and pipeline spare parts from the Xingtai factory catalogue.',
+    '不知道哪一款适合你的工况？\n联系我们，由专业人员根据你的施工需求、输送距离和实际工况，为你推荐更合适、更有性价比的设备。',
+  ),
+  selectionSectionBody: L(
+    'Match project conditions to catalogue specifications and recommended models. Match capacity, conveying distance, power type and site conditions to catalogue parameters to shortlist suitable models.',
+    '这是我们根据长期销售与实际成交经验整理的快速选型指南。\n根据你的施工类型、输送量、输送距离、动力需求和现场条件，快速缩小适合的产品范围。\n\n不确定实际效果，或者不知道哪一款更划算？\n联系我们，把你的工况告诉我们，由专业人员帮你选择更合适的机型，避免买大、买小或买错。',
+  ),
+  factorySectionBody: L(
+    'Workshop production, assembly, inspection and packing at the Xingtai factory in Renze Industrial Park. Source manufacturing in Xingtai, Hebei: workshop production, assembly, inspection and factory packing for concrete machinery.',
+    '不确定产品实际款式，或者想先确认设备到底长什么样？\n联系我们，由生产厂家直接为你介绍具体产品、配置和实际出厂情况。\n\n从源头了解设备，比只看图片和参数更放心。\n你可以直接向厂家确认产品细节、配置和出厂信息，再决定是否购买。',
+  ),
+  factorySectionLink: L('View factory', '查看真实产品'),
 };
 
 export const factoryNarrativeIds = [

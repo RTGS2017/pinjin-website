@@ -59,9 +59,9 @@ export const langCodes: readonly Lang[] = languages.map((l) => l.code);
 
 /**
  * 进入 sitemap / hreflang 的语言。
- * pt/ar/ru 仍提供界面，但产品正文大量回退英文，暂不作为独立索引语言。
+ * 只收录英文。zh/pt/ar/ru 仍可打开，页面 noindex，规范链接指向英文，避免译文重复干扰英文收录。
  */
-export const indexedLangs = ['en', 'zh'] as const;
+export const indexedLangs = ['en'] as const;
 export type IndexedLang = (typeof indexedLangs)[number];
 
 export function isIndexedLang(value: string | undefined | null): value is IndexedLang {

@@ -4,94 +4,110 @@ import type { LocalizedText } from '@/i18n/types';
 const L = (en: string, zh: string): LocalizedText => ({ en, zh });
 
 export const article: BlogPost = {
-  slug: "electric-15-concrete-pump-applications",
-  title: { en: "Building — Creation / Environmental impacts / Building services / Building damage", zh: "电动15型混凝土泵：Building（Creation / Environmental impacts / Building services / Building damage）", pt: "Electric 15 Concrete Pump for Small Building Sites: Building — Creation / Environmental impacts / Building services / Building damage", ar: "Electric 15 Concrete Pump for Small Building Sites: Building — Creation / Environmental impacts / Building services / Building damage", ru: "Electric 15 Concrete Pump for Small Building Sites: Building — Creation / Environmental impacts / Building services / Building damage" },
-  seoTitle: { en: "Building — Creation", zh: "Building：Creation", pt: "Building — Creation", ar: "Building — Creation", ru: "Building — Creation" },
-  description: { en: "The source chapter “Creation” stays on that page. Electric 15 Concrete Pump for Small Building Sites keeps the row already written here. Printed cells already on this page: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", zh: "来源章节「Creation」留在来源页。电动15型混凝土泵仍是这里已经写过的那一行。本页已经印出的读数：8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW。", pt: "O capítulo “Creation” fica na página de origem. Electric 15 Concrete Pump for Small Building Sites continua a ser a linha já escrita aqui. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ar: "يبقى الفصل «Creation» في صفحة المصدر. Electric 15 Concrete Pump for Small Building Sites هو الصف المكتوب هنا من قبل. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ru: "Глава “Creation” остаётся на странице-источнике. Electric 15 Concrete Pump for Small Building Sites — это уже записанная здесь строка. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW." },
-  category: "product-guide",
-  date: "2026-08-26",
-  keywords: [
-    "compact concrete pump",
-    "small building concrete pump",
-    "electric 15 concrete pump",
-    "Xingtai compact concrete pump",
-    "secondary structure concrete pump",
-  ],
-  relatedProductSlugs: [
-    "electric-15-concrete-pump",
-    "electric-20-concrete-pump",
-    "electric-10-series-concrete-pump",
-  ],
-  relatedArticleSlugs: [
-    "concrete-pump-for-basement-underground",
-    "trailer-concrete-pump-towing-chassis",
-    "mini-concrete-pump-narrow-space",
-  ],
+  slug: 'electric-15-concrete-pump-applications',
+  title: L(
+    'Electric 15 Concrete Pump for Small Building Sites',
+    '电动15型混凝土泵：小型建筑与二次结构怎么选',
+  ),
+  seoTitle: L(
+    'Electric 15 Concrete Pump for 2–3 Floor Houses',
+    '电动15型：2–3层与二次结构',
+  ),
+  description: L(
+    'Hebei Pinjin Machinery lists the Electric 15 in Xingtai as 15 kW, 8–10 m³/h, 15–20 m vertical and 60–80 m horizontal. Use that row for short secondary-structure lines, not for a high-rise.',
+    '河北品锦机械在邢台把电动15型列为15 kW、8–10 m³/h、垂直15–20 m、水平60–80 m。它对照的是短距离二次结构，不是高层。',
+  ),
+  category: 'product-guide',
+  date: '2026-08-26',
+  dateModified: '2026-10-16',
+  keywords: ['electric 15 concrete pump', 'small building concrete pump', 'secondary structure concrete pump'],
+  primaryKeyword: 'electric 15 concrete pump',
+  relatedProductSlugs: ['electric-15-concrete-pump', 'electric-20-concrete-pump', 'electric-10-series-concrete-pump'],
+  relatedArticleSlugs: ['electric-20-vs-30-concrete-pump', 'concrete-pump-pipe-dn-selection'],
   relatedPaths: [
-    {
-      href: "/products/electric-concrete-pumps",
-      label: L(
-        "Electric concrete pump manufacturer China",
-        "中国电动混凝土泵厂家",
-      ),
-    },
-    {
-      href: "/solutions/construction",
-      label: L("Building construction pumping", "建筑施工泵送应用"),
-    },
-    {
-      href: "/contact",
-      label: L("Contact Hebei Pinjin Machinery", "联系河北品锦机械"),
-    },
-    {
-      href: "/blog/secondary-structure-concrete-pump-column-beam",
-      label: L(
-        "Concrete pump for secondary structure columns and beams",
-        "二次结构梁柱混凝土泵",
-      ),
-    },
+    { href: '/products/electric-15-concrete-pump', label: L('Electric 15 product page', '电动15型产品页') },
+    { href: '/products/electric-concrete-pumps', label: L('Electric concrete pumps', '电动混凝土泵') },
+    { href: '/contact', label: L('Ask Xingtai for this row', '按这一行向邢台询价') },
   ],
+  indexLangs: ['en'],
+  answerBlock: {
+    what: L(
+      'The Electric 15 row is a 15 kW compact pump: 8–10 m³/h, 15–20 m vertical, 60–80 m horizontal, aggregate 1–3 cm, pipe 100–125 mm, and 450 kg.',
+      '电动15型这一行是15 kW紧凑泵：8–10 m³/h、垂直15–20 m、水平60–80 m、骨料1–3 cm、管径100–125 mm、整机450 kg。',
+    ),
+    who: L(
+      'Buyers placing concrete on a 2–3 floor house or a short secondary-structure line who already have site power.',
+      '已有工地电源、要给2–3层房屋或短距离二次结构布料的买家。',
+    ),
+    factors: [
+      L('15 kW motor and 450 kg total weight', '电机15 kW，整机450 kg'),
+      L('Vertical limit on the row is 15–20 m', '目录垂直高度是15–20 m'),
+      L('Aggregate on this row is 1–3 cm', '这一行骨料是1–3 cm'),
+    ],
+    relatedModels: ['electric-15-concrete-pump', 'electric-20-concrete-pump'],
+  },
   content: [
     {
-      heading: { en: "Creation", zh: "Creation", pt: "Creation", ar: "Creation", ru: "Creation" },
+      heading: L('What the Xingtai row actually lists', '邢台这一行写了什么'),
       paragraphs: [
-        { en: "The source chapter “Creation” stays on that page. Electric 15 Concrete Pump for Small Building Sites keeps the row already written here. Printed cells already on this page: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", zh: "来源章节「Creation」留在来源页。电动15型混凝土泵仍是这里已经写过的那一行。本页已经印出的读数：8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW。", pt: "O capítulo “Creation” fica na página de origem. Electric 15 Concrete Pump for Small Building Sites continua a ser a linha já escrita aqui. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ar: "يبقى الفصل «Creation» في صفحة المصدر. Electric 15 Concrete Pump for Small Building Sites هو الصف المكتوب هنا من قبل. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ru: "Глава “Creation” остаётся на странице-источнике. Electric 15 Concrete Pump for Small Building Sites — это уже записанная здесь строка. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW." },
-        { en: "Electric 15 Concrete Pump for Small Building Sites", zh: "客户常问电动15型够不够用。我们按邢台工厂已公布目录，把这台紧凑型混凝土泵对照2–3层自建房与二次结构，不编造未列出的压力、料斗或工期。", pt: "As casas em branco nesta página continuam em branco. “Creation” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Creation» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Creation” их не заполняет." },
+        L(
+          'Hebei Pinjin Machinery builds the Electric 15 in Xingtai. The published row is 15 kW, theoretical output 8–10 m³/h, vertical delivery 15–20 m, horizontal delivery 60–80 m, aggregate 1–3 cm, delivery pipe 100–125 mm, size 1900 × 900 × 1200 mm, and total weight 450 kg.',
+          '河北品锦机械在邢台生产电动15型。已公布的一行是：15 kW、理论输送量8–10 m³/h、垂直15–20 m、水平60–80 m、骨料1–3 cm、输送管100–125 mm、外形1900 × 900 × 1200 mm、整机450 kg。',
+        ),
+        L(
+          'Those figures are the selection limits. A floor count, a photo of another machine, or a marketplace average does not add metres to this row.',
+          '选型以这些数字为界。楼层数、别的机器的照片，或市场上的平均口径，都不会给这一行加米数。',
+        ),
       ],
       image: {
-        src: "/images/articles/electric-15-concrete-pump-applications/Durham_Cathedral_Nave.jpg",
-        alt: { en: "Figure from the source page about Building", zh: "来源页插图：Building", pt: "Figura da página de origem sobre Building", ar: "صورة من صفحة المصدر عن Building", ru: "Иллюстрация со страницы-источника: Building" },
-        caption: { en: "Image from the source page: https://en.wikipedia.org/wiki/Building", zh: "图片来自来源页：https://en.wikipedia.org/wiki/Building", pt: "Imagem da página de origem: https://en.wikipedia.org/wiki/Building", ar: "صورة من صفحة المصدر: https://en.wikipedia.org/wiki/Building", ru: "Изображение со страницы-источника: https://en.wikipedia.org/wiki/Building" },
+        src: '/images/factory/pinjin-concrete-pump-manufacturing.webp',
+        alt: L(
+          'Trailer concrete pump assembly at the Hebei Pinjin Machinery factory in Xingtai',
+          '河北品锦机械邢台工厂的拖式混凝土泵装配',
+        ),
+        caption: L(
+          'Xingtai factory assembly. The Electric 15 nameplate is the catalogue row, not this wide shop photo.',
+          '邢台工厂装配现场。电动15型的铭牌以目录那一行为准，不以这张车间全景代替。',
+        ),
       },
     },
     {
-      heading: { en: "Environmental impacts", zh: "Environmental impacts", pt: "Environmental impacts", ar: "Environmental impacts", ru: "Environmental impacts" },
+      heading: L('Where 15–20 m vertical is enough', '垂直15–20 m够用的场合'),
       paragraphs: [
-        { en: "“Environmental impacts” is not a substitute specification. Electric 15 Concrete Pump for Small Building Sites stays the printed row. No added figure is taken from that chapter.", zh: "「Environmental impacts」不能代替规格。电动15型混凝土泵维持已印的那一行。这一节不另加数字。", pt: "“Environmental impacts” não substitui uma especificação. Electric 15 Concrete Pump for Small Building Sites mantém a linha impressa. Esse capítulo não acrescenta valor.", ar: "«Environmental impacts» لا يحل محل مواصفة. يبقى Electric 15 Concrete Pump for Small Building Sites على الصف المطبوع. هذا الفصل لا يضيف رقمًا.", ru: "“Environmental impacts” не заменяет характеристику. Electric 15 Concrete Pump for Small Building Sites остаётся напечатанной строкой. Эта глава не добавляет цифру." },
+        L(
+          'A low house or a secondary-structure pour that stays inside 15–20 m vertical and 60–80 m horizontal can be checked against this row. The pump needs site power for the 15 kW motor. It is not a diesel set and it is not a spraying machine.',
+          '低层房屋或二次结构，只要垂直落在15–20 m、水平落在60–80 m以内，就可以对照这一行。15 kW电机需要工地电源。它不是柴油机组，也不是喷涂机。',
+        ),
       ],
     },
     {
-      heading: { en: "Building services", zh: "Building services", pt: "Building services", ar: "Building services", ru: "Building services" },
+      heading: L('When to leave this row', '什么时候不要停在这一行'),
       paragraphs: [
-        { en: "“Building services” is background. An enquiry for Electric 15 Concrete Pump for Small Building Sites still uses the cells already written. No added figure is taken from that chapter.", zh: "「Building services」是背景。电动15型混凝土泵的询价仍看已经写下的单元格。这一节不另加数字。", pt: "“Building services” é contexto. Um pedido sobre Electric 15 Concrete Pump for Small Building Sites continua a usar as casas já escritas. Esse capítulo não acrescenta valor.", ar: "«Building services» خلفية. طلب Electric 15 Concrete Pump for Small Building Sites يبقى على الخلايا المكتوبة من قبل. هذا الفصل لا يضيف رقمًا.", ru: "“Building services” — фон. Запрос по Electric 15 Concrete Pump for Small Building Sites по-прежнему смотрит на уже записанные клетки. Эта глава не добавляет цифру." },
+        L(
+          'Electric 20, built in the same factory, is a different row: 22 kW, the same 8–10 m³/h band, 10 MPa, 120 m horizontal / 40 m vertical, 80 mm pipe, aggregate 1–2 cm, and 900 kg. If the measured vertical rise is above 20 m, open Electric 20 or a higher row instead of stretching the Electric 15 numbers.',
+          '同一工厂的电动20型是另一行：22 kW、同样是8–10 m³/h这一档、10 MPa、水平120 m / 垂直40 m、管径80 mm、骨料1–2 cm、900 kg。量到的垂直高度超过20 m时，去看电动20型或更高的一行，不要把电动15型的数字拉长。',
+        ),
+        L(
+          'Send Xingtai the measured horizontal and vertical pipe, the largest stone, and whether the site has power. The quote follows the row you name.',
+          '把量到的水平管、垂直管、最大石子，以及工地有没有电，发给邢台。报价按你点名的那一行。',
+        ),
       ],
     },
-    {
-      heading: { en: "Building damage", zh: "Building damage", pt: "Building damage", ar: "Building damage", ru: "Building damage" },
-      paragraphs: [
-        { en: "Read “Building damage” as context from the source. It is not a new nameplate for Electric 15 Concrete Pump for Small Building Sites. Printed cells already on this page: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", zh: "「Building damage」只作来源页上的背景，不是给电动15型混凝土泵新造的铭牌。本页已经印出的读数：8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW。", pt: "Leia “Building damage” como contexto da origem. Não é uma placa nova para Electric 15 Concrete Pump for Small Building Sites. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ar: "«Building damage» سياق من صفحة المصدر فقط، وليس لوحة جديدة لـ Electric 15 Concrete Pump for Small Building Sites. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ru: "“Building damage” — только контекст источника, а не новая табличка для Electric 15 Concrete Pump for Small Building Sites. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW." },
-        { en: "Blank cells on this page stay blank. “Building damage” does not fill them.", zh: "本页没写出来的格子继续空着。「Building damage」不去填它们。", pt: "As casas em branco nesta página continuam em branco. “Building damage” não as preenche.", ar: "الخانات الفارغة في هذه الصفحة تبقى فارغة. «Building damage» لا يملؤها.", ru: "Пустые клетки на этой странице остаются пустыми. “Building damage” их не заполняет." },
-      ],
-    }
   ],
   faqs: [
     {
-      question: { en: "Does “Creation” add a cell to Electric 15 Concrete Pump for Small Building Sites?", zh: "「Creation」会给电动15型混凝土泵增加单元格吗？", pt: "“Creation” acrescenta uma casa a Electric 15 Concrete Pump for Small Building Sites?", ar: "هل يضيف «Creation» خانة إلى Electric 15 Concrete Pump for Small Building Sites؟", ru: "Добавляет ли “Creation” клетку к Electric 15 Concrete Pump for Small Building Sites?" },
-      answer: { en: "No. Electric 15 Concrete Pump for Small Building Sites", zh: "不会。客户常问电动15型够不够用。我们按邢台工厂已公布目录，把这台紧凑型混凝土泵对照2–3层自建房与二次结构，不编造未列出的压力、料斗或工期。", pt: "Não. Valores já impressos nesta página: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ar: "لا. قيم مطبوعة أصلًا في هذه الصفحة: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW.", ru: "Нет. Уже напечатанные значения на этой странице: 8–10 m³/h, 15–20 m, 60–80 m, 1–3 cm, 15 kW." },
+      question: L('Is the Electric 15 a high-rise pump?', '电动15型是高层泵吗？'),
+      answer: L(
+        'No. Its published vertical delivery is 15–20 m. High-rise rows on this catalogue are separate machines, such as Electric 60 and Electric 80.',
+        '不是。它公布的垂直输送高度是15–20 m。本目录里的高层行是另外的机器，例如电动60型和电动80型。',
+      ),
     },
     {
-      question: { en: "Can “Environmental impacts” fill a blank cell for Electric 15 Concrete Pump for Small Building Sites?", zh: "「Environmental impacts」能补上电动15型混凝土泵的空白格吗？", pt: "“Environmental impacts” pode preencher uma casa em branco de Electric 15 Concrete Pump for Small Building Sites?", ar: "هل يستطيع «Environmental impacts» ملء خانة فارغة لـ Electric 15 Concrete Pump for Small Building Sites؟", ru: "Может ли “Environmental impacts” заполнить пустую клетку для Electric 15 Concrete Pump for Small Building Sites?" },
-      answer: { en: "No. Blank cells for Electric 15 Concrete Pump for Small Building Sites stay blank.", zh: "不能。电动15型混凝土泵没写出来的格子继续空着。", pt: "Não. As casas em branco de Electric 15 Concrete Pump for Small Building Sites continuam em branco.", ar: "لا. الخانات الفارغة لـ Electric 15 Concrete Pump for Small Building Sites تبقى فارغة.", ru: "Нет. Пустые клетки для Electric 15 Concrete Pump for Small Building Sites остаются пустыми." },
-    }
+      question: L('Does 450 kg include a truck-mounted boom?', '450 kg里包含车载布料杆吗？'),
+      answer: L(
+        'No. 450 kg is the listed total weight of this compact trailer pump. Hebei Pinjin Machinery does not catalogue truck-mounted boom pumps.',
+        '不包含。450 kg是这台紧凑型拖泵的整机重量。河北品锦机械的目录里没有车载臂架泵。',
+      ),
+    },
   ],
 };
